@@ -1,0 +1,19 @@
+{
+  "pick_language": "Pick Language",
+  "welcome": "Welcome to Islamic Quiz.",
+  "message": "Test your knowledge about Islam by answering the questions.",
+  "startbtn": "Start quiz",
+  "bookmark": "Bookmarks",
+  "setting": "Settings",
+  "about": "About Us",
+  "completed": "Quiz Completed!",
+  "stop": "Stop",
+  "score": "Your Score",
+  "tryagain": "Try Again",
+  "savescore": "Save Score",
+  "bookmarksaved": "Bookmark saved",
+  "bookmarkremoved": "Bookmark removed",
+  "questions": "Questions",
+  "question": "Question",
+  "result":"Result"
+}

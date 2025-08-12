@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "category": "Pillars of Islam",
+    "question": {
+      "en": "What is the meaning of Salah?",
+      "am": "ሣላቅ ማለት ምን ይሆናል?",
+      "om": "Salah jechuun maal jechuu dha?"
+    },
+    "options": {
+      "en": ["Fasting", "Prayer", "Charity", "Pilgrimage"],
+      "am": ["ጾም", "ጸሎት", "ቁርባን", "ሃገር መግባት"],
+      "om": ["Sooma", "Salaata", "Sadaqaa", "Hajj"]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 2,
+    "category": "Qur'an",
+    "question": {
+      "en": "How many chapters are in the Qur'an?",
+      "am": "በቁርኣን ውስጥ ምን ትክክለኛ ምዕራፍ አሉ?",
+      "om": "Qur'aanni bakka meeqa qaba?"
+    },
+    "options": {
+      "en": ["100", "114", "124", "99"],
+      "am": ["100", "114", "124", "99"],
+      "om": ["100", "114", "124", "99"]
+    },
+    "answerIndex": 1
+  }
+]

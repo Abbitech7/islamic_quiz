@@ -1,0 +1,19 @@
+{
+  "pick_language":"ቋንቋ ይምረጡ",
+  "welcome": "እንኳን ወደ Islamic Quiz በደህና መጡ።",
+  "message": "ጥያቄዎቹን በመመለስ ስለ እስልምና ያለዎትን እውቀት ይፈትኑ።",
+  "startbtn": "ጥያቄ ጀምር",
+  "bookmark": "ዕልባቶች",
+  "setting": "ቅንብሮች",
+  "about":"ስለ እኛ",
+  "completed":"ጥያቄው ተጠናቅቋል!",
+  "stop":"አቁም",
+  "score":"የእርስዎ ነጥብ",
+  "tryagain":"እንደገና ይሞክሩ",
+  "savescore":"ነጥብ አስቀምጥ",
+  "bookmarksaved":"ዕልባት ተቀምጧል",
+  "bookmarkremoved":"ዕልባት ተሰርዟል",
+  "questions":"ጥያቄዎች",
+  "question":"ጥያቄ",
+  "result":"ውጤት"
+}
