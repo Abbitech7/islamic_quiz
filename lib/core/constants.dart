@@ -7,6 +7,6 @@ const btnTextStyle = TextStyle(
   decoration: TextDecoration.none,
   color: Colors.white,
   fontSize: 27,
-  fontFamily: 'Poppins',
+  fontFamily: 'Cairo',
   fontWeight: FontWeight.w100,
 );

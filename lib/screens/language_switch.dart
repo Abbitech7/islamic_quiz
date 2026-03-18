@@ -40,6 +40,12 @@ class LanguageSwitch extends StatelessWidget {
                 SizedBox(height: 16),
                 GastureButton(
                   icon: Icons.language,
+                  text: 'العربية',
+                  onTab: () => _setLanguage(context, 'ar'),
+                ),
+                SizedBox(height: 16),
+                GastureButton(
+                  icon: Icons.language,
                   text: 'አማርኛ',
                   onTab: () => _setLanguage(context, 'am'),
                 ),

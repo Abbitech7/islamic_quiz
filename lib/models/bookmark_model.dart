@@ -7,7 +7,7 @@ class BookmarkModel {
   static const _bookmarkKey = 'quiz_bookmark';
   static const _scoreKey = 'save_score';
 
-  static const String keyQuizId = 'quizId';
+  static const String keyAttemptedQue = 'attempted';
   static const String keyQuestionIndex = 'questionIndex';
   static const String keyScore = 'score';
 
@@ -57,13 +57,13 @@ class BookmarkModel {
   }
 
   static Future<void> saveScore({
-    required int quizId,
-    required double score,
+    required int attemptedQue,
+    required int score,
     required int questionIndex,
   }) async {
     final prefs = await SharedPreferences.getInstance();
     final scoreData = {
-      keyQuizId: quizId,
+      keyAttemptedQue: attemptedQue,
       keyScore: score,
       keyQuestionIndex: questionIndex,
     };

@@ -5,7 +5,6 @@ import 'package:islamic_quiz/core/constants.dart';
 import 'package:islamic_quiz/models/bookmark_model.dart';
 import 'package:islamic_quiz/models/question_model.dart';
 import 'package:islamic_quiz/screens/result_screen.dart';
-import 'package:islamic_quiz/widgets/bottom_sheets.dart';
 import 'package:islamic_quiz/widgets/quiz_content.dart';
 import 'package:islamic_quiz/provider/quiz_provider.dart';
 
@@ -51,7 +50,9 @@ class _BookmarkScreenState extends ConsumerState<BookmarkScreen>
       _bookmarkedQuestions.addAll(bookmarkedQuestions);
       isLoading = false;
     });
-    ref.read(quizProvider.notifier).loadQuestions(bookmarkedQuestions, ref);
+    ref
+        .read(quizProvider.notifier)
+        .loadQuestions(bookmarkedQuestions, 0, 0, 0, ref);
     if (_bookmarkedQuestions.isNotEmpty) {
       _loadBookmarkStatus(_bookmarkedQuestions.first.id);
     }
@@ -91,9 +92,8 @@ class _BookmarkScreenState extends ConsumerState<BookmarkScreen>
         shadowColor: const Color(0xFF000000),
         backgroundColor: primaryColor,
         iconTheme: const IconThemeData(color: Colors.white),
-        title: Text('bookmark'.tr(), style: theme.textTheme.headlineLarge),
+        title: Text('bookmark'.tr(), style: theme.textTheme.headlineSmall),
       ),
-      bottomSheet: BottomSheets(),
       body: _bookmarkedQuestions.isNotEmpty
           ? QuizContent(
               pageController: _pageController,
@@ -161,6 +161,23 @@ class _BookmarkScreenState extends ConsumerState<BookmarkScreen>
                   _loadBookmarkStatus(_bookmarkedQuestions[_currentIndex].id);
                 } else {
                   _goToResultScreen();
+                }
+              },
+              onPrev: () {
+                if (_currentIndex > 0) {
+                  ref.read(quizProvider.notifier).prev(ref);
+                  setState(() {
+                    _currentIndex--;
+                    selectedIndex = null;
+                    hasAnswered = false;
+                  });
+                  _pageController.previousPage(
+                    duration: const Duration(milliseconds: 500),
+                    curve: Curves.easeInOut,
+                  );
+                  _loadBookmarkStatus(_bookmarkedQuestions[_currentIndex].id);
+                } else {
+                  return;
                 }
               },
 

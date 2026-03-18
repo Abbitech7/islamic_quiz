@@ -20,6 +20,7 @@ class QuizContent extends StatefulWidget {
   final Function(Question question) toggleBookmark;
   final bool isBookmarked;
   final VoidCallback onPressed;
+  final VoidCallback onPrev;
   final VoidCallback onTapped;
   final int? correctAnsweIndex;
 
@@ -33,6 +34,7 @@ class QuizContent extends StatefulWidget {
     required this.onFinished,
     required this.onPressed,
     required this.onTapped,
+    required this.onPrev,
     required this.questionLength,
     required this.questions,
     required this.selectedIndex,
@@ -196,8 +198,6 @@ class _QuizContentState extends State<QuizContent> {
                                     );
                                   },
                                 ),
-
-                                // Bottom Buttons
                                 Padding(
                                   padding: const EdgeInsets.symmetric(
                                     vertical: 10,
@@ -234,20 +234,19 @@ class _QuizContentState extends State<QuizContent> {
                                             : Colors.white,
                                       ),
                                       IconButtons(
-                                        icon: Icons.double_arrow,
+                                        icon: Icons.arrow_circle_left,
+                                        onPressed: widget.onPrev,
+                                        color: Colors.white,
+                                      ),
+                                      IconButtons(
+                                        icon: Icons.arrow_circle_right,
                                         onPressed: widget.onPressed,
                                         color: Colors.white,
                                       ),
-                                      ElevatedButton(
+                                      IconButtons(
                                         onPressed: widget.onTapped,
-                                        child: Text(
-                                          'stop'.tr(),
-                                          style: const TextStyle(
-                                            fontFamily: 'Poppins',
-                                            color: primaryColor,
-                                            fontSize: 24,
-                                          ),
-                                        ),
+                                        icon: Icons.pause,
+                                        color: Colors.white,
                                       ),
                                     ],
                                   ),

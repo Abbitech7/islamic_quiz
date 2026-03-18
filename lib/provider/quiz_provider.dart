@@ -53,12 +53,18 @@ class QuizController extends StateNotifier<QuizState> {
         ),
       );
 
-  Future<void> loadQuestions(List<Question> questions, WidgetRef ref) async {
+  Future<void> loadQuestions(
+    List<Question> questions,
+    int currenstIndx,
+    int scr,
+    int attemptedQesn,
+    WidgetRef ref,
+  ) async {
     state = QuizState(
       questions: questions,
-      currentIndex: 0,
-      score: 0,
-      attemptedQuestion: 0,
+      currentIndex: currenstIndx,
+      score: scr,
+      attemptedQuestion: attemptedQesn,
       color: primaryColor,
       correctAnswerIndex: null,
     );
@@ -96,6 +102,18 @@ class QuizController extends StateNotifier<QuizState> {
     ref.read(timerProvider.notifier).start();
   }
 
+  Future<void> prev(WidgetRef ref) async {
+    if (state.currentIndex <= 0) return;
+
+    state = state.copyWith(
+      currentIndex: state.currentIndex - 1,
+      color: primaryColor,
+      correctAnswerIndex: null,
+    );
+
+    ref.read(timerProvider.notifier).start();
+  }
+
   Future<void> skip(WidgetRef ref, {bool countAttempt = true}) async {
     if (state.currentIndex >= state.questions.length) return;
 
@@ -126,6 +144,24 @@ class QuizController extends StateNotifier<QuizState> {
       correctAnswerIndex: null,
     );
     ref.read(timerProvider.notifier).reset();
+  }
+
+  void resume(
+    List<Question> loadedQuestions,
+    int index,
+    int scr,
+    int attQuestion,
+    WidgetRef ref,
+  ) {
+    state = state.copyWith(
+      questions: loadedQuestions,
+      currentIndex: index,
+      score: scr,
+      attemptedQuestion: attQuestion,
+      color: primaryColor,
+      correctAnswerIndex: null,
+    );
+    ref.read(timerProvider.notifier).start();
   }
 }
 

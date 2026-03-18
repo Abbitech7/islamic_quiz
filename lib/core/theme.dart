@@ -3,7 +3,7 @@ import 'package:islamic_quiz/core/constants.dart';
 
 final ThemeData appTheme = ThemeData(
   scaffoldBackgroundColor: primaryColor,
-  fontFamily: 'Poppins',
+  fontFamily: 'Cairo',
   textTheme: const TextTheme(
     headlineLarge: TextStyle(
       fontSize: 30,
@@ -18,7 +18,7 @@ final ThemeData appTheme = ThemeData(
     ),
     bodyLarge: TextStyle(fontSize: 20, color: Colors.black54),
     headlineSmall: TextStyle(
-      fontFamily: 'Poppins',
+      fontFamily: 'Cairo',
       fontSize: 20,
       color: Colors.white,
     ),

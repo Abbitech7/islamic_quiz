@@ -1,19 +1,21 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:islamic_quiz/core/constants.dart';
+import 'package:islamic_quiz/models/bookmark_model.dart';
 import 'package:islamic_quiz/screens/bookmark_screen.dart';
 import 'package:islamic_quiz/screens/quiz_screen.dart';
 import 'package:islamic_quiz/screens/settings.dart';
 import 'package:islamic_quiz/widgets/gasture_button.dart';
 
-class StartScreen extends StatefulWidget {
+class StartScreen extends ConsumerStatefulWidget {
   const StartScreen({super.key});
 
   @override
-  State<StartScreen> createState() => _StartScreenState();
+  ConsumerState<StartScreen> createState() => _StartScreenState();
 }
 
-class _StartScreenState extends State<StartScreen>
+class _StartScreenState extends ConsumerState<StartScreen>
     with TickerProviderStateMixin {
   late final AnimationController _btn1Controller;
   late final AnimationController _btn2Controller;
@@ -78,11 +80,7 @@ class _StartScreenState extends State<StartScreen>
         shadowColor: const Color(0xFF000000),
         backgroundColor: primaryColor,
         iconTheme: const IconThemeData(color: Colors.white),
-        title: Text(
-          'Islamic Quiz',
-          style: theme.textTheme.headlineLarge,
-          
-        ),
+        title: Text('Islamic Quiz', style: theme.textTheme.headlineSmall),
       ),
       body: SafeArea(
         child: Center(
@@ -94,24 +92,10 @@ class _StartScreenState extends State<StartScreen>
                 crossAxisAlignment: CrossAxisAlignment.center,
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  Image.asset('assets/icons/Islamic_Quiz.png', height: 200),
-                  Container(
-                    width: double.infinity,
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 16,
-                      vertical: 8,
-                    ),
-                    decoration: BoxDecoration(
-                      border: Border.all(width: 3, color: Colors.white),
-                      borderRadius: BorderRadius.circular(12),
-                    ),
-                    child: Text(
-                      'ISLAMIC QUIZ',
-                      style: theme.textTheme.headlineLarge,
-                      textAlign: TextAlign.center,
-                    ),
+                  Image.asset(
+                    'assets/icons/Islamic_Quiz.png',
+                    height: 200,
                   ),
-                  SizedBox(height: 24),
                   Card(
                     elevation: 8,
                     shape: RoundedRectangleBorder(
@@ -141,17 +125,86 @@ class _StartScreenState extends State<StartScreen>
                       ),
                     ),
                   ),
-
                   const SizedBox(height: 24),
                   SlideTransition(
                     position: _btn1Offset,
                     child: GastureButton(
                       icon: Icons.play_arrow,
                       text: 'startbtn'.tr(),
-                      onTab: () => Navigator.push(
-                        context,
-                        MaterialPageRoute(builder: (ctx) => QuizScreen()),
-                      ),
+                      onTab: () async {
+                        final savedData = await BookmarkModel.getScore();
+                        if (savedData != null) {
+                          showDialog(
+                            context: context,
+                            builder: (ctx) => AlertDialog(
+                              backgroundColor: containerBg,
+                              title: Text(
+                                'resume'.tr(),
+                                style: theme.textTheme.headlineMedium,
+                              ),
+                              content: Text(
+                                'resume_msg'.tr(),
+                                style: theme.textTheme.bodyLarge,
+                              ),
+                              actions: [
+                                ElevatedButton(
+                                  style: ButtonStyle(
+                                    backgroundColor: WidgetStateProperty.all(
+                                      Colors.white24,
+                                    ),
+                                  ),
+                                  onPressed: () async {
+                                    await BookmarkModel.clearScore();
+                                    Navigator.push(
+                                      context,
+                                      MaterialPageRoute(
+                                        builder: (context) => QuizScreen(
+                                          isResume: false,
+                                          isRestored: true,
+                                        ),
+                                      ),
+                                    );
+                                  },
+                                  child: Text(
+                                    'startnew'.tr(),
+                                    style: TextStyle(color: Colors.black),
+                                  ),
+                                ),
+                                ElevatedButton(
+                                  style: ButtonStyle(
+                                    backgroundColor: WidgetStateProperty.all(
+                                      secondaryColor,
+                                    ),
+                                  ),
+                                  onPressed: () async {
+                                    Navigator.push(
+                                      context,
+                                      MaterialPageRoute(
+                                        builder: (context) => QuizScreen(
+                                          isResume: true,
+                                          isRestored: false,
+                                        ),
+                                      ),
+                                    );
+                                  },
+                                  child: Text(
+                                    'continue'.tr(),
+                                    style: TextStyle(color: Colors.white),
+                                  ),
+                                ),
+                              ],
+                            ),
+                          );
+                        } else {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) =>
+                                  QuizScreen(isResume: false, isRestored: true),
+                            ),
+                          );
+                        }
+                      },
                     ),
                   ),
                   const SizedBox(height: 16),
@@ -175,9 +228,10 @@ class _StartScreenState extends State<StartScreen>
                       icon: Icons.settings,
                       text: 'setting'.tr(),
                       onTab: () {
-                        Navigator.push(
+                        Navigator.pushAndRemoveUntil(
                           context,
                           MaterialPageRoute(builder: (ctx) => Settings()),
+                          (Route<dynamic> route) => false,
                         );
                       },
                     ),

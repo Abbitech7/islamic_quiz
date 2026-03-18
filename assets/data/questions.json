@@ -1,31 +1,2059 @@
 [
   {
     "id": 1,
-    "category": "Pillars of Islam",
+    "category": "Islam",
     "question": {
-      "en": "What is the meaning of Salah?",
-      "am": "ሣላቅ ማለት ምን ይሆናል?",
-      "om": "Salah jechuun maal jechuu dha?"
+      "en": "How many pillars of Islam are there?",
+      "am": "የእስልምና መሠረቶች ስንት ናቸው?",
+      "om": "Arkaanni Islaamaa meeqa?",
+      "ar": "كم عدد أركان الإسلام؟"
     },
     "options": {
-      "en": ["Fasting", "Prayer", "Charity", "Pilgrimage"],
-      "am": ["ጾም", "ጸሎት", "ቁርባን", "ሃገር መግባት"],
-      "om": ["Sooma", "Salaata", "Sadaqaa", "Hajj"]
+      "en": ["3", "4", "5", "6"],
+      "am": ["3", "4", "5", "6"],
+      "om": ["3", "4", "5", "6"],
+      "ar": ["3", "4", "5", "6"]
+    },
+    "answerIndex": 2
+  },
+  {
+    "id": 2,
+    "category": "Faith",
+    "question": {
+      "en": "How many pillars of Iman (faith) are there?",
+      "am": "የእምነት መሠረቶች ስንት ናቸው?",
+      "om": "Arkaanni Imaanaa meeqa?",
+      "ar": "كم عدد أركان الإيمان؟"
+    },
+    "options": {
+      "en": ["3", "4", "5", "6"],
+      "am": ["3", "4", "5", "6"],
+      "om": ["3", "4", "5", "6"],
+      "ar": ["3", "4", "5", "6"]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 3,
+    "category": "Islamic Practices",
+    "question": {
+      "en": "How many obligatory daily prayers are there in Islam?",
+      "am": "በእስልምና ስንት የግዴታ ዕለታዊ ጸሎቶች አሉ?",
+      "om": "Salaanni Fardii meeqa?",
+      "ar": "كم عدد الصلوات المفروضة يومياً في الإسلام؟"
+    },
+    "options": {
+      "en": ["50", "5", "15", "10"],
+      "am": ["50", "5", "15", "10"],
+      "om": ["50", "5", "15", "10"],
+      "ar": ["50", "5", "15", "10"]
     },
     "answerIndex": 1
   },
   {
-    "id": 2,
+    "id": 4,
+    "category": "Prophet's Life",
+    "question": {
+      "en": "Which wife of the Prophet was married to him by Allah?",
+      "am": "የመልአኩ ሚስት በአላህ የተጋበዘች ማን ናት?",
+      "om": "Haati manaa Rasuulaa (S.A.W) kan Rabbiin (S.W) nikaaha Rasuulaaf godhe eenyu?",
+      "ar": "أي من زوجات النبي ﷺ زوجه الله بها؟"
+    },
+    "options": {
+      "en": [
+        "Aisha bint Abu Bakr",
+        "Zaynab bint Khuzaymah",
+        "Zaynab bint Jahsh",
+        "Khadijah bint Khuwaylid"
+      ],
+      "am": [
+        "ዓይሻ ቢንት አቡ በከር",
+        "ዘይናብ ቢንት ኩዛይማ",
+        "ዘይናብ ቢንት ጃህሽ",
+        "ክሀዲጃ ቢንት ኩዌሊድ"
+      ],
+      "om": [
+        "Aa'ishaa Bint Abubakar",
+        "Zeeynabaa Bint Khuzaymaa",
+        "Zeeynabaa Bint Jahash",
+        "Khadijja Bint Khuwelid"
+      ],
+      "ar": [
+        "عائشة بنت أبي بكر",
+        "زينب بنت خزيمة",
+        "زينب بنت جحش",
+        "خديجة بنت خويلد"
+      ]
+    },
+    "answerIndex": 2
+  },
+  {
+    "id": 5,
+    "category": "Angels",
+    "question": {
+      "en": "Which two angels were sent to earth to teach people about magic as a test?",
+      "am": "ሰዎችን ለማስፈተን ስርጭት ለማስተማር ወደ ምድር የተላኩት መላእክት ማነው?",
+      "om": "Malaa'ikoonni lamaan Rabbiin mokkortiif akka isaan sihrii ilma namaa barsiisan erge eenyu?",
+      "ar": "أي ملكين أرسلهما الله إلى الأرض لتعليم السحر اختبارًا للناس؟"
+    },
+    "options": {
+      "en": [
+        "Harut and Marut",
+        "Nakheer and Munkheer",
+        "Mikail and Israfil",
+        "Mikail and Marut"
+      ],
+      "am": ["ሀሩትና ማሩት", "ናኪርና ሙንኪር", "ሚካኢልና እስራፊል", "ሚካኢልና ማሩት"],
+      "om": [
+        "Haaruut fi Maaruut",
+        "Nakhiir fi Munkhiir",
+        "Mikaa'ilii fi Israafil",
+        "Mikaa'ilii fi Maaruut"
+      ],
+      "ar": ["هاروت وماروت", "نكير ومنكر", "ميكائيل وإسرافيل", "ميكائيل وماروت"]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 6,
+    "category": "Angels",
+    "question": {
+      "en": "Which angel will blow the trumpet on the Day of Judgment?",
+      "am": "በዳኝነት ቀን መለከቱን የሚሰማው መልአክ ማነው?",
+      "om": "Mala'ikaan guyyaa Qiyaamaa geessuu Xurunbaa afuufuu eenyu?",
+      "ar": "أي ملك ينفخ في الصور يوم القيامة؟"
+    },
+    "options": {
+      "en": ["Mikail", "Israfil", "Jibreel", "Angel of Death"],
+      "am": ["ሚካኢል", "እስራፊል", "ጁብሪል", "መላክ አል-ማውት"],
+      "om": ["Mikaa'il", "Israafil", "Jibriil", "Malik Al-mawt"],
+      "ar": ["ميكائيل", "إسرافيل", "جبريل", "ملك الموت"]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 7,
+    "category": "Angels",
+    "question": {
+      "en": "Which angel is responsible for rain and winds?",
+      "am": "ለዝናብ እና ለነፋስ የሚመራው መልአክ ማነው?",
+      "om": "Mala'ikaan rooba roobsisuufi bubbee bubbisiisuuf Rabbiin qooda kenneef eenyu?",
+      "ar": "أي ملك مسؤول عن المطر والرياح؟"
+    },
+    "options": {
+      "en": ["Mikail", "Israfil", "Jibreel", "Angel of Death"],
+      "am": ["ሚካኢል", "እስራፊል", "ጁብሪል", "መላክ አል-ማውት"],
+      "om": ["Mikaa'il", "Israafil", "Jibriil", "Malik Al-mawt"],
+      "ar": ["ميكائيل", "إسرافيل", "جبريل", "ملك الموت"]
+    },
+    "answerIndex": 0
+  },
+
+  {
+    "id": 8,
     "category": "Qur'an",
     "question": {
       "en": "How many chapters are in the Qur'an?",
       "am": "በቁርኣን ውስጥ ምን ትክክለኛ ምዕራፍ አሉ?",
-      "om": "Qur'aanni bakka meeqa qaba?"
+      "om": "Qur'aanni bakka meeqa qaba?",
+      "ar": "كم عدد سور القرآن؟"
     },
     "options": {
       "en": ["100", "114", "124", "99"],
       "am": ["100", "114", "124", "99"],
-      "om": ["100", "114", "124", "99"]
+      "om": ["100", "114", "124", "99"],
+      "ar": ["100", "114", "124", "99"]
+    },
+    "answerIndex": 1
+  },
+
+  {
+    "id": 9,
+    "category": "Prophet's Life",
+    "question": {
+      "en": "What is the name of the age in which the Prophet ﷺ was born?",
+      "am": "ነቢዩ ﷺ የተወለዱበት ዘመን ማን ይባላል?",
+      "om": "Barri Rasuulli keessa dhalatani maal jedham?",
+      "ar": "ما اسم العصر الذي ولد فيه النبي ﷺ؟"
+    },
+    "options": {
+      "en": ["Slavery age", "Elephant age", "War age", "Lion age"],
+      "am": ["የባርነት ዘመን", "የዝሆን ዓመት", "የጦርነት ዓመት", "የአንበሳ ዓመት"],
+      "om": ["Bara Garbaa", "Bara Arbaa", "Bara Lolaa", "Bara Leencaa"],
+      "ar": ["عصر العبودية", "عصر الفيلة", "عصر الحرب", "عصر الأسد"]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 10,
+    "category": "Islamic History",
+    "question": {
+      "en": "How many elephants did Abraha bring to destroy the Kaaba?",
+      "am": "አብርሃ ካባን ለማፍረስ ስንት ዝሆኖችን አመጣ?",
+      "om": "Lakkofsi Arbaa kan Abrahaan ka'aabaa cabsuuf yaabbatee dhufe meeqa?",
+      "ar": "كم عدد الأفيال التي جاء بها أبرهة لهدم الكعبة؟"
+    },
+    "options": {
+      "en": ["12 elephants", "13 elephants", "14 elephants", "15 elephants"],
+      "am": ["ዝሆን 12", "ዝሆን 13", "ዝሆን 14", "ዝሆን 15"],
+      "om": ["Arba 12", "Arba 13", "Arba 14", "Arba 15"],
+      "ar": ["12 فيل", "13 فيل", "14 فيل", "15 فيل"]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 11,
+    "category": "Islamic History",
+    "question": {
+      "en": "During the Prophet's time, what was the place called where the disbelievers gathered?",
+      "am": "በነብዩ (ሶ.ዐ.ወ) ጊዜ ካፊሮች የሚሰበሰቡበት ቦታ ምን ይባላል?",
+      "om": "Zabana Rasuulaa (S.A.W) bakki Mushrikoonni itti Mari'atan maal jedhama?",
+      "ar": "في زمن الرسول ﷺ، ما اسم المكان الذي كان يجتمع فيه المشركون؟"
+    },
+    "options": {
+      "en": ["Dar al-Nadwa", "Dar al-Quraysh", "Dar al-Shura", "Dar al-Aswad"],
+      "am": ["ዳሩል ናድዋ", "ዳሩል ቁራይሽ", "ዳሩል ሹራ", "ዳሩል አስዋድ"],
+      "om": [
+        "Daarul Nadwaa",
+        "Daarul Quraayshii",
+        "Daarul Shuuraa",
+        "Daarul Aswad"
+      ],
+      "ar": ["دار الندوة", "دار قريش", "دار الشورى", "دار الأسود"]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 12,
+    "category": "Islamic History",
+    "question": {
+      "en": "During the Prophet's time, what was the place called where the believers gathered?",
+      "am": "በነብዩ (ሶ.ዐ.ወ) ጊዜ ምእመናን የሚሰበሰቡበት ቦታ ምን ይባላል?",
+      "om": "Zabana Rasuulaa (S.A.W) bakki Mu'uumintoonni itti Mari'atan maal jedhama?",
+      "ar": "في زمن الرسول ﷺ، ما اسم المكان الذي كان يجتمع فيه المؤمنون؟"
+    },
+    "options": {
+      "en": ["Dar al-Nadwa", "Dar al-Salam", "Dar al-Shura", "Dar al-Arqam"],
+      "am": ["ዳሩል ናድዋ", "ዳሩል ሰላም", "ዳሩል ሹራ", "ዳሩል አርቃም"],
+      "om": [
+        "Daarul Nadwaa",
+        "Daarul Salaam",
+        "Daarul Shuuraa",
+        "Daarul Arqaam"
+      ],
+      "ar": ["دار الندوة", "دار السلام", "دار الشورى", "دار الأرقم"]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 13,
+    "category": "Qur'an",
+    "question": {
+      "en": "From where was the Qur'an revealed to the Prophet?",
+      "am": "ቁርኣን ወደ ነብዩ ﷺ የምወርድበት ጊዘ ከየት ነበር?",
+      "om": "Qur'aanni Nabiyyirratti kan bu'aa ture eessarraa ture?",
+      "ar": "من أين نزل القرآن على النبي ﷺ؟"
+    },
+    "options": {
+      "en": [
+        "Sama'ul Qur'an",
+        "Sidrat al-Muntaha",
+        "Makanul Qur'an",
+        "Nur al-Sama'i"
+      ],
+      "am": ["ሰማኡል ቁርኣን", "ሲድራት አል-ሙንታሀ", "መካኑል ቁርኣን", "ኑሩስሰማኢ"],
+      "om": [
+        "Samaa'ul Qur'aan",
+        "Sidratal Muntaha",
+        "Makaanul Qur'aan",
+        "Nuurussamaa'i"
+      ],
+      "ar": ["سماع القرآن", "سدرة المنتهى", "مكان القرآن", "نور السماء"]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 14,
+    "category": "Prophets",
+    "question": {
+      "en": "Which prophet's people all believed in him?",
+      "am": "ሕዝቡ ሙሉ በሙሉ ያመነለት ነቢይ ማነው?",
+      "om": "Nabiyyiin ummanni isaa hundi itti amante eenyu?",
+      "ar": "أي نبي آمن به جميع قومه؟"
+    },
+    "options": {
+      "en": [
+        "Prophet Yunus (A.S)",
+        "Prophet Muhammad (S.A.W)",
+        "Prophet Jesus (A.S)",
+        "Prophet Yusuf (A.S)"
+      ],
+      "am": [
+        "ነቢዩ ዩኑስ (አ.ሰ)",
+        "ነቢዩ ሙሐመድ (ሶ.ወ)",
+        "ነቢዩ ኢየሱስ (አ.ሰ)",
+        "ነቢዩ ዮሴፍ (አ.ሰ)"
+      ],
+      "om": [
+        "Nabi Yuunus(A.S)",
+        "Nabi Muhammad(S.A.W)",
+        "Nabi Iisaa(A.S)",
+        "Nabi Yuusuuf(A.S)"
+      ],
+      "ar": [
+        "النبي يونس (ع)",
+        "النبي محمد (ص)",
+        "النبي عيسى (ع)",
+        "النبي يوسف (ع)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 15,
+    "category": "Prophets",
+    "question": {
+      "en": "Which prophet's people did not all believe in him?",
+      "am": "ሕዝቡ ሙሉ በሙሉ ያልናመነለት ነቢይ ማነው?",
+      "om": "Nabiyyiin ummanni isaa hundi itti hin amaniin eenyu?",
+      "ar": "أي نبي لم يؤمن به جميع قومه؟"
+    },
+    "options": {
+      "en": [
+        "Prophet Yunus (A.S)",
+        "Prophet Lut (A.S)",
+        "Prophet Jesus (A.S)",
+        "Prophet Yusuf (A.S)"
+      ],
+      "am": [
+        "ነቢዩ ዩኑስ (አ.ሰ)",
+        "ነቢዩ ሉጥ (አ.ሰ)",
+        "ነቢዩ ኢየሱስ (አ.ሰ)",
+        "ነቢዩ ዮሴፍ (አ.ሰ)"
+      ],
+      "om": [
+        "Nabi Yuunus(A.S)",
+        "Nabi Luux(A.S)",
+        "Nabi Iisaa(A.S)",
+        "Nabi Yuusuuf(A.S)"
+      ],
+      "ar": [
+        "النبي يونس (ع)",
+        "النبي لوط (ع)",
+        "النبي عيسى (ع)",
+        "النبي يوسف (ع)"
+      ]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 16,
+    "category": "Islamic Scientists",
+    "question": {
+      "en": "Among Islamic scientists, who was the first to build an aircraft?",
+      "am": "የኢስላም ሳይንቲስቶች መካከል የመጀመሪያው አውሮፕላን የሠራው ማነው?",
+      "om": "Saayintistoota Islaamaa keessaa kan jalqaba xiyyaara hojjete eenyu?",
+      "ar": "من بين علماء الإسلام، من كان أول من صنع طائرة؟"
+    },
+    "options": {
+      "en": ["Ibn Sina", "Ibn Battuta", "Ibn Hayyan", "Abbas Ibn Firnas"],
+      "am": ["ኢብኑ ሲና", "ኢብኑ ባቱታ", "ኢብኑ ሀያን", "አባስ ኢብኑ ፊርናስ"],
+      "om": [
+        "Ibnu Siinaa",
+        "Ibnu Baatutaa",
+        "Ibnu Hayyaan",
+        "Abbaas Ibnu Firnaas"
+      ],
+      "ar": ["ابن سينا", "ابن بطوطة", "ابن حيان", "عباس ابن فرناس"]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 17,
+    "category": "Prophets",
+    "question": {
+      "en": "Which prophet died without being born?",
+      "am": "የተወለደ በፊት የሞተው ነቢይ ማነው?",
+      "om": "Nabiyyiin osoo hin dhalatin du'e eenyu?",
+      "ar": "أي نبي الذي مات ولم يولد؟"
+    },
+    "options": {
+      "en": [
+        "Prophet Adam (A.S)",
+        "Prophet Muhammad (S.A.W)",
+        "Prophet Jesus (A.S)",
+        "Prophet Yusuf (A.S)"
+      ],
+      "am": [
+        "ነቢዩ አዳም (አ.ሰ)",
+        "ነቢዩ ሙሐመድ (ሶ.ወ)",
+        "ነቢዩ ኢየሱስ (አ.ሰ)",
+        "ነቢዩ ዮሴፍ (አ.ሰ)"
+      ],
+      "om": [
+        "Nabi Aadam(A.S)",
+        "Nabi Muhammad(S.A.W)",
+        "Nabi Iisaa(A.S)",
+        "Nabi Yuusuuf(A.S)"
+      ],
+      "ar": [
+        "النبي آدم (ع)",
+        "النبي محمد (ص)",
+        "النبي عيسى (ع)",
+        "النبي يوسف (ع)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 18,
+    "category": "Islamic History",
+    "question": {
+      "en": "In Islamic history, who performed the first surgery?",
+      "am": "በኢስላም ታሪክ ውስጥ የመጀመሪያውን ቀዶ ጥገና የከናወነው ማነው?",
+      "om": "Seenaa Islaamaa keessatti yeroo jalqabaaf eenyutu baqaqsanii yaaluu jalqabe?",
+      "ar": "في تاريخ الإسلام، من أجرى أول عملية جراحية؟"
+    },
+    "options": {
+      "en": ["Ibn Sina", "Angel Jibreel (A.S)", "Ibn Buklan", "Al-Razi"],
+      "am": ["ኢብኑ ሲና", "መልአክ ጁብሪል (አ.ሰ)", "ኢብኑ ቡክላን", "አል-ራዚ"],
+      "om": ["Ibnu Siinaa", "Jibriil(A.S)", "Ibnu Buxlaan", "Al-Razi"],
+      "ar": ["ابن سينا", "جبريل (ع)", "ابن بخلان", "الرازي"]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 19,
+    "category": "Prophets",
+    "question": {
+      "en": "On which day and month did Allah save Prophet Musa (A.S) from Pharaoh?",
+      "am": "አላህ ነብዩላህ ሙሳን (ዐ.ሰ) ከፈርዖን ያዳነው በየትኛው ቀን እና ወር ነው?",
+      "om": "Rabbiin Guyyaa fi Ji'a kami Nabi Muusaa (A.S) Fir'awnaan jalaa isa baase?",
+      "ar": "في أي يوم وشهر أنقذ الله النبي موسى (ع) من فرعون؟"
+    },
+    "options": {
+      "en": [
+        "10th of Muharram",
+        "9th of Dhul-Qi'dah",
+        "10th of Safar",
+        "10th of Dhul-Hijjah"
+      ],
+      "am": ["ሙሐረም 10ኛ", "ዙልቂዳ 9ኛ", "ሳፈር 10ኛ", "ዙልሂጃ 10ኛ"],
+      "om": [
+        "Ji'a Muharram Guyyaa 10ffaa",
+        "Ji'a Zulqiidaa Guyyaa 9ffaa",
+        "Ji'a Safar Guyyaa 10ffaa",
+        "Ji'a Zulhijjaa Guyyaa 10ffaa"
+      ],
+      "ar": ["10 محرم", "9 ذو القعدة", "10 صفر", "10 ذو الحجة"]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 20,
+    "category": "Prophets & Companions",
+    "question": {
+      "en": "Who said, 'If I had been alive when you were sent as a Prophet, I would have supported you strongly' before the Prophet was sent?",
+      "am": "መልእክተኛው ﷺ ከመላካቸው በፊት ‘በተላኩበት ጊዜ እኔ በህይወት ብኖር ኖሮ ለናንተ ታላቅ ረዳት በሆንኩ ነበር’ ያለው ሰው ማነው?",
+      "om": "Namni osoo Rasuulli hin ergamin, 'Yoo ati ergamte yeroo sana jiraadhee silaa tumsa guddaa siif ta’a' jedhe eenyu?",
+      "ar": "من الذي قال لو كنت حياً حين بعثت لنصرتك أشد النصر قبل أن يبعث النبي؟"
+    },
+    "options": {
+      "en": [
+        "Abdul Muttalib Bin Hashim",
+        "Waraqa Bin Nawfal",
+        "Suraqa Bin Malik",
+        "Khabab Ibn al-Aratt"
+      ],
+      "am": [
+        "አብዱል ሙጥጠሊብ ቢን ሐሺም",
+        "ወራቃ ቢን ናውፋል",
+        "ሱራቃ ቢን ማሊክ",
+        "ካባብ ኢብኑ አል-አራት"
+      ],
+      "om": [
+        "Abdul Muxxalib Bin Hashem",
+        "Waraaqaa Bin Nawfal",
+        "Suraaqaa Bin Maalik",
+        "Kabbaab Ibnu Arat"
+      ],
+      "ar": [
+        "عبد المطلب بن هاشم",
+        "ورقة بن نوفل",
+        "سراقة بن مالك",
+        "خباب بن الأرت"
+      ]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 21,
+    "category": "Angels",
+    "question": {
+      "en": "Which angel takes the soul?",
+      "am": "ነፍስን የሚወስደው የትኛው መልአክ ነው?",
+      "om": "Mala'ikaan lubbuu baasuu eenyu?",
+      "ar": "من هو الملك الذي يقبض الأرواح؟"
+    },
+    "options": {
+      "en": ["Mikail", "Israfil", "Jibril", "Angel of Death"],
+      "am": ["ሚካኢል", "እስራፊል", "ጄብሪል", "መላክ አል-ማውት"],
+      "om": ["Mikaa'il", "Israafil", "Jibriil", "Malik Al-mawt"],
+      "ar": ["ميكائيل", "إسرافيل", "جبريل", "ملك الموت"]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 22,
+    "category": "Qur'an",
+    "question": {
+      "en": "Which chapter of the Qur'an is called the heart of the Qur'an?",
+      "am": "በቁርኣን ውስጥ የቁርኣን ልብ ተብሎ የሚጠራው ምን ሱራ ነው?",
+      "om": "Suuraa Qur'aanaa keessaa suuraan onnee Qur'aanaa ta’e kami?",
+      "ar": "أي سورة في القرآن تُسمى قلب القرآن؟"
+    },
+    "options": {
+      "en": ["Surah Ikhlas", "Surah Baqarah", "Surah Yasin", "Surah Tawbah"],
+      "am": ["ሱራቱ ኢክላስ", "ሱራቱ በቀረ", "ሱራቱ ያሲን", "ሱራቱ ተውባ"],
+      "om": [
+        "Suuraa Ikhlaas",
+        "Suuraa Baqaraa",
+        "Suuraa Yaasiin",
+        "Suuraa Tawbaa"
+      ],
+      "ar": ["سورة الإخلاص", "سورة البقرة", "سورة يس", "سورة التوبة"]
+    },
+    "answerIndex": 2
+  },
+  {
+    "id": 23,
+    "category": "Faith",
+    "question": {
+      "en": "Which is more important than anything else?",
+      "am": "ከሁሉም ነገር የበለጠ አስፈላጊ የሆነው ምንድነው?",
+      "om": "Kan hunda caalaa barbaachisu kami?",
+      "ar": "ما هو الأهم من كل شيء؟"
+    },
+    "options": {
+      "en": ["Fear of Allah", "Prayer", "Fasting", "Zakat"],
+      "am": ["የአላህን ፍርሃት", "ሶላት", "ሶም", "ዘካት"],
+      "om": ["Sodaa Rabbii", "Salaata", "Soomana", "Zakaa"],
+      "ar": ["خشية الله", "الصلاة", "الصوم", "الزكاة"]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 24,
+    "category": "Prophets",
+    "question": {
+      "en": "Which prophet stayed in the belly of a whale for three days?",
+      "am": "በዓሣ ሆድ ውስጥ ለሦስት ቀናት የቆየ የትኛው ነብይ ነው?",
+      "om": "Nabiyyiin guyyaa sadiif garaa Qurxummii keessa bule eenyu?",
+      "ar": "أي نبي مكث في بطن الحوت ثلاثة أيام؟"
+    },
+    "options": {
+      "en": [
+        "Prophet Yunus (A.S)",
+        "Prophet Lut (A.S)",
+        "Prophet Nuh (A.S)",
+        "Prophet Sulaiman (A.S)"
+      ],
+      "am": ["ነቢዩ ዩኑስ (አ.ሰ)", "ነቢዩ ሉጥ (አ.ሰ)", "ነቢዩ ኑህ (አ.ሰ)", "ነቢዩ ሰላማን (አ.ሰ)"],
+      "om": [
+        "Nabi Yuunus(A.S)",
+        "Nabi Luux(A.S)",
+        "Nabi Nuuh(A.S)",
+        "Nabi Suleymaan(A.S)"
+      ],
+      "ar": ["النبي يونس", "النبي لوط", "النبي نوح", "النبي سليمان"]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 25,
+    "category": "Qur'an",
+    "question": {
+      "en": "Which chapter of the Qur'an is equal to one-third of the Qur'an?",
+      "am": "በቁርኣን ውስጥ የአንድ ሶስተኛ ክፍል የሚመስል ሱራ ማን ነው?",
+      "om": "Suuraa Qur'aanaa keessaa suuraan 1/3 ffaa Qur'aanaa ta'e kami?",
+      "ar": "أي سورة في القرآن تعدل ثلث القرآن؟"
+    },
+    "options": {
+      "en": ["Surah Mulk", "Surah Nas", "Surah Falaq", "Surah Ikhlas"],
+      "am": ["ሱራቱ ሙልክ", "ሱራቱ ናስ", "ሱራቱ ፈላቅ", "ሱራቱ ኢክላስ"],
+      "om": ["Suuraa Mulk", "Suuraa Naas", "Suuraa Falaq", "Suuraa Iklaas"],
+      "ar": ["سورة الملك", "سورة الناس", "سورة الفلق", "سورة الإخلاص"]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 26,
+    "category": "Prophets",
+    "question": {
+      "en": "Which prophet is known for building an ark (ship)?",
+      "am": "መርከብ በመስራት የሚታወቀው ነብይ ማን ነበር?",
+      "om": "Markaba(Doonii) hojjetuutiin Nabiyyiin beekamu eenyu?",
+      "ar": "أي نبي اشتهر بصنع سفينة؟"
+    },
+    "options": {
+      "en": [
+        "Prophet Nuh (A.S)",
+        "Prophet Lut (A.S)",
+        "Prophet Yunus (A.S)",
+        "Prophet Sulaiman (A.S)"
+      ],
+      "am": ["ነቢዩ ኑህ (አ.ሰ)", "ነቢዩ ሉጥ (አ.ሰ)", "ነቢዩ ዩኑስ (አ.ሰ)", "ነቢዩ ሰላማን (አ.ሰ)"],
+      "om": [
+        "Nabi Nuuh(A.S)",
+        "Nabi Luux(A.S)",
+        "Nabi Yuunus(A.S)",
+        "Nabi Sulaymaan(A.S)"
+      ],
+      "ar": ["النبي نوح", "النبي لوط", "النبي يونس", "النبي سليمان"]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 27,
+    "category": "Prophets",
+    "question": {
+      "en": "Which prophet was the first to make clothes?",
+      "am": "በመጀመሪያ ልብስ የሰራው የትኛው ነቢይ ነው?",
+      "om": "Nabiyyiin Uffata(Huccuu) hojjate(hodhe) eenyu?",
+      "ar": "أي نبي كان أول من صنع الملابس؟"
+    },
+    "options": {
+      "en": [
+        "Prophet Nuh (A.S)",
+        "Prophet Idris (A.S)",
+        "Prophet Yunus (A.S)",
+        "Prophet Yusuf (A.S)"
+      ],
+      "am": [
+        "ነቢዩ ኑህ (አ.ሰ)",
+        "ነቢዩ ኢድሪስ (አ.ሰ)",
+        "ነቢዩ ዩኑስ (አ.ሰ)",
+        "ነቢዩ ዩሱፍ (አ.ሰ)"
+      ],
+      "om": [
+        "Nabi Nuuh(A.S)",
+        "Nabi Idiris(A.S)",
+        "Nabi Yuunus(A.S)",
+        "Nabi Yuusuuf(A.S)"
+      ],
+      "ar": ["النبي نوح", "النبي إدريس", "النبي يونس", "النبي يوسف"]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 28,
+    "category": "Angels",
+    "question": {
+      "en": "Which angel never laughed since he was created?",
+      "am": "አላህ ከፈጠረው ጀምሮ ያልሳቀ የትኛው መልአክ ነው?",
+      "om": "Malaa'ikaan erga rabbiin isa uumee irraa jalqabee kolfee hin beekne eenyu?",
+      "ar": "أي مَلَك لم يضحك منذ أن خلقه الله؟"
+    },
+    "options": {
+      "en": ["Jibreel", "Israfeel", "Mika'il", "Malik"],
+      "am": ["ጁብሪል", "እስራፊል", "ሚካኢል", "ማሊክ"],
+      "om": ["Jibriil", "Israafil", "Mikaa'il", "Maalik"],
+      "ar": ["جبريل", "إسرافيل", "ميكائيل", "مالك"]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 29,
+    "category": "Angels",
+    "question": {
+      "en": "Which angel records the good deeds of humans?",
+      "am": "የሰው መልካም ሥራዎችን የሚመዘግብ መልአክ ማን ነው?",
+      "om": "Malaa'ikaan Kheeyrii(Hojii gaarii) namaa katabu eenyu?",
+      "ar": "أي مَلَك يكتب الحسنات؟"
+    },
+    "options": {
+      "en": ["Atid", "Raqib", "Jibreel", "Malik"],
+      "am": ["አቲድ", "ራቂብ", "ጁብሪል", "ማሊክ"],
+      "om": ["Atiid", "Raqiib", "Jibriil", "Maalik"],
+      "ar": ["عتيد", "رقيب", "جبريل", "مالك"]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 30,
+    "category": "Angels",
+    "question": {
+      "en": "Which angel records the bad deeds of humans?",
+      "am": "የሰው ክፉ ሥራዎችን የሚመዘግብ መልአክ ማን ነው?",
+      "om": "Malaa'ikaan Dilii(Hojii badduu) namaa katabu eenyu?",
+      "ar": "أي مَلَك يكتب السيئات؟"
+    },
+    "options": {
+      "en": ["Raqib", "Atid", "Nakheer", "Munkheer"],
+      "am": ["ራቂብ", "አቲድ", "ናኪር", "ሙንኪር"],
+      "om": ["Raqiib", "Atiid", "Nakhiir", "Munkhiir"],
+      "ar": ["رقيب", "عتيد", "نَكير", "مُنكِر"]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 31,
+    "category": "Angels",
+    "question": {
+      "en": "Which angel is responsible for guarding the gate of Paradise?",
+      "am": "የጀነት በር የሚጠብቅ የትኛው መልአክ ነው?",
+      "om": "Malaa'ikaan Karra(Ulaa) Jannataa akka eeguuf Rabbiin qooda kenneef eenyu?",
+      "ar": "أي مَلَك أوكل بحراسة باب الجنة؟"
+    },
+    "options": {
+      "en": ["Atid", "Raqib", "Ridwan", "Malik"],
+      "am": ["አቲድ", "ራቂብ", "ሪድዋን", "ማሊክ"],
+      "om": ["Atiid", "Raqiib", "Ridwaan", "Maalik"],
+      "ar": ["عتيد", "رقيب", "رضوان", "مالك"]
+    },
+    "answerIndex": 2
+  },
+  {
+    "id": 32,
+    "category": "Angels",
+    "question": {
+      "en": "Which angel is responsible for guarding the gate of Hell?",
+      "am": "የጀሀነምን በር የመጠበቅ ሃላፊነት ያለበት የትኛው መልአክ ነው?",
+      "om": "Malaa'ikaan Karra(Ulaa) Jahannamaa akka eeguuf Rabbiin qooda kenneef eenyu?",
+      "ar": "أي مَلَك أوكل بحراسة باب جهنم؟"
+    },
+    "options": {
+      "en": ["Atid", "Raqib", "Ridwan", "Malik"],
+      "am": ["አቲድ", "ራቂብ", "ሪድዋን", "ማሊክ"],
+      "om": ["Atiid", "Raqiib", "Ridwaan", "Maalik"],
+      "ar": ["عتيد", "رقيب", "رضوان", "مالك"]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 33,
+    "category": "Angels",
+    "question": {
+      "en": "How many wings does Angel Jibreel have?",
+      "am": "መልአኩ ጁብሪል ስንት ክንፍ አለው?",
+      "om": "Malaa'ikaan Jibriil Koola(baallee) meeqa qaba?",
+      "ar": "كم عدد أجنحة المَلَك جبريل؟"
+    },
+    "options": {
+      "en": ["100", "1000", "600", "300"],
+      "am": ["100", "1000", "600", "300"],
+      "om": ["100", "1000", "600", "300"],
+      "ar": ["100", "1000", "600", "300"]
+    },
+    "answerIndex": 2
+  },
+  {
+    "id": 34,
+    "category": "Companions",
+    "question": {
+      "en": "Which companion entered Paradise without ever praying to Allah?",
+      "am": "ለአሏህ ሱጁድ (ሶላት) ሳይሰግድ ጀነት የገባው ሰሀባ ማን ነው?",
+      "om": "Sahaabaan gaaf tokkoyyu osoo Rabbiif hin sujuudin(hin salaatin) Jannata seenee eenyu?",
+      "ar": "أي صحابي دخل الجنة دون أن يسجد لله؟"
+    },
+    "options": {
+      "en": [
+        "Mu'az bin Sa'ad (R.A)",
+        "Sa'ad bin Abi Waqqas (R.A)",
+        "Ameer ibn Thabit (R.A)",
+        "Zubair ibn Awwam (R.A)"
+      ],
+      "am": ["ሙዓዝ ቢን ሳድ", "ሳድ ቢን አቢ ዋቅቃስ", "አሚር ኢብኑ ሳቢት", "ዙቤይር ኢብኑ አዋም"],
+      "om": [
+        "Mu'aaz Binu Sa'aad(R.A)",
+        "Sa'aad Binu Abiwaqqaas(R.A)",
+        "Amiir Ibnu Saabit(R.A)",
+        "Zubeeyr Ibnu Awwaam(R.A)"
+      ],
+      "ar": [
+        "معاذ بن سعد",
+        "سعد بن أبي وقاص",
+        "أمير بن ثابت",
+        "الزبير بن العوام"
+      ]
+    },
+    "answerIndex": 2
+  },
+  {
+    "id": 35,
+    "category": "Companions",
+    "question": {
+      "en": "Which companion's staff turned into a sword?",
+      "am": "የትኛዉ ሰሃባ በትር ወደ ሰይፍ ተቀየረ?",
+      "om": "Sahaabaan Uleen Isaa Seeyfii taateef eenyu?",
+      "ar": "أي صحابي تحولت عصاه إلى سيف؟"
+    },
+    "options": {
+      "en": [
+        "Khalid ibn al-Walid (R.A)",
+        "Sa'ad bin Abi Waqqas (R.A)",
+        "Ukaasha (R.A)",
+        "Zubair ibn Awwam (R.A)"
+      ],
+      "am": ["ኃሊድ ኢብኑ ወሊድ", "ሳድ ቢን አቢ ዋቅቃስ", "ኡካሻ", "ዙቤይር ኢብኑ አዋም"],
+      "om": [
+        "Khaalid Ibnu Waliid(R.A)",
+        "Sa'aad Binu Abiwaqqaas(R.A)",
+        "Ukaashaa(R.A)",
+        "Zubeeyr Ibnu Awwaam(R.A)"
+      ],
+      "ar": ["خالد بن الوليد", "سعد بن أبي وقاص", "عكاشة", "الزبير بن العوام"]
+    },
+    "answerIndex": 2
+  },
+  {
+    "id": 36,
+    "category": "History",
+    "question": {
+      "en": "Who was the first person to conquer Masjid Al-Aqsa in Islamic history?",
+      "am": "በእስልምና ታሪክ የአል አቅሳን መስጂድ በድል የከፈተ የመጀመሪያው ሰው ማን ነበር?",
+      "om": "Seenaa Islaamummaa keessatti namni yeroo jalqabaatiif masjiida Aqsaa injifannoon bane eenyu?",
+      "ar": "من كان أول من فتح مسجد الأقصى في التاريخ الإسلامي؟"
+    },
+    "options": {
+      "en": [
+        "Khalid ibn al-Walid (R.A)",
+        "Umar ibn Khattab (R.A)",
+        "Muawiyah ibn Abi Sufyan",
+        "Zubair ibn Awwam (R.A)"
+      ],
+      "am": ["ኃሊድ ኢብኑ ወሊድ", "ዑማር ኢብኑ ክጥብ", "ሙዓዊያ ኢብኑ አቢ ሱፊያን", "ዙቤይር ኢብኑ አዋም"],
+      "om": [
+        "Khaalid Ibnu Waliid(R.A)",
+        "Umar Ibnu Khaxxab(R.A)",
+        "Mu'aawiyaa Ibnu Abu Sufiyaan",
+        "Zubeeyr Ibnu Awwaam(R.A)"
+      ],
+      "ar": [
+        "خالد بن الوليد",
+        "عمر بن الخطاب",
+        "معاوية بن أبي سفيان",
+        "الزبير بن العوام"
+      ]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 37,
+    "category": "Prophets",
+    "question": {
+      "en": "Which prophet was sent twice in two different eras?",
+      "am": "በሁለት ተለያዩ ዘመኖች ሁለት ጊዜ የተላከው ነቢይ ማን ነው?",
+      "om": "Nabiyyiin yeroo lama zabana lama kan garaa garaa keessa ergame nabiyyii kami?",
+      "ar": "أي نبي أرسل مرتين في عصرين مختلفين؟"
+    },
+    "options": {
+      "en": [
+        "Prophet Musa (A.S)",
+        "Prophet Nuh (A.S)",
+        "Prophet Zakariya (A.S)",
+        "Prophet Idris (A.S)"
+      ],
+      "am": [
+        "ነቢዩ ሙሳ (አ.ሰ)",
+        "ነቢዩ ኑህ (አ.ሰ)",
+        "ነቢዩ ዘካሪያ (አ.ሰ)",
+        "ነቢዩ ኢድሪስ (አ.ሰ)"
+      ],
+      "om": [
+        "Nabi Muusaa(A.S)",
+        "Nabi Nuuh(A.S)",
+        "Nabi Zakkaariyaa(A.S)",
+        "Nabi Indris(A.S)"
+      ],
+      "ar": ["النبي موسى", "النبي نوح", "النبي زكريا", "النبي إدريس"]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 38,
+    "category": "Qur'an",
+    "question": {
+      "en": "How many times is the name of Prophet Musa mentioned in the Qur'an?",
+      "am": "የነብዩላህ ሙሳ ስም በቁርኣን ውስጥ ስንት ጊዜ ተጠቅሷል?",
+      "om": "Maqaan nabi Muusaa(A.S) Qur'aana Keessatti si'a meeqa dubbatame?",
+      "ar": "كم مرة ذُكر اسم النبي موسى في القرآن؟"
+    },
+    "options": {
+      "en": ["120 times", "126 times", "130 times", "136 times"],
+      "am": ["120 ጊዜ", "126 ጊዜ", "130 ጊዜ", "136 ጊዜ"],
+      "om": ["Si'a 120", "Si'a 126", "Si'a 130", "Si'a 136"],
+      "ar": ["120 مرة", "126 مرة", "130 مرة", "136 مرة"]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 39,
+    "category": "Prophets",
+    "question": {
+      "en": "Which prophet was the first to write?",
+      "am": "ለመጀመሪያ ጊዜ ጽሁፍ የጻፈው የትኛው ነቢይ ነው?",
+      "om": "Nabiyyiin Yeroo jalqabaaf Barreeffama barreesse kami?",
+      "ar": "أي نبي كان أول من كتب؟"
+    },
+    "options": {
+      "en": [
+        "Prophet Musa (A.S)",
+        "Prophet Nuh (A.S)",
+        "Prophet Zakariya (A.S)",
+        "Prophet Idris (A.S)"
+      ],
+      "am": [
+        "ነቢዩ ሙሳ (አ.ሰ)",
+        "ነቢዩ ኑህ (አ.ሰ)",
+        "ነቢዩ ዘካሪያ (አ.ሰ)",
+        "ነቢዩ ኢድሪስ (አ.ሰ)"
+      ],
+      "om": [
+        "Nabi Muusaa(A.S)",
+        "Nabi Nuuh(A.S)",
+        "Nabi Zakkaariyaa(A.S)",
+        "Nabi Indris(A.S)"
+      ],
+      "ar": ["النبي موسى", "النبي نوح", "النبي زكريا", "النبي إدريس"]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 40,
+    "category": "Prophets",
+    "question": {
+      "en": "Who was the first person to make soap?",
+      "am": "ማን ነበር መጀመሪያ ጊዜ ሳሙና የሰራው?",
+      "om": "Namni yeroo jalqabaatiif saamunaa dalage eenyu?",
+      "ar": "من كان أول من صنع الصابون؟"
+    },
+    "options": {
+      "en": [
+        "Prophet Musa (A.S)",
+        "Prophet Sulaiman (A.S)",
+        "Prophet Zakariya (A.S)",
+        "Prophet Muhammad (S.A.W)"
+      ],
+      "am": [
+        "ነቢዩ ሙሳ (አ.ሰ)",
+        "ነቢዩ ሰላማን (አ.ሰ)",
+        "ነቢዩ ዘካሪያ (አ.ሰ)",
+        "ነቢዩ ሙሐመድ (ሰ.ወ)"
+      ],
+      "om": [
+        "Nabi Muusaa(A.S)",
+        "Nabi Sulaymaan(A.S)",
+        "Nabi Zakkaariyaa(A.S)",
+        "Nabi Muhammad(S.A.W)"
+      ],
+      "ar": ["النبي موسى", "النبي سليمان", "النبي زكريا", "النبي محمد"]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 41,
+    "category": "Prophets",
+    "question": {
+      "en": "Which prophet had a blind eye?",
+      "am": "ዐይኑ የተዘጋ የነበረው ነቢይ ማን ነው?",
+      "om": "Nabiyyiin Iji isaa Jaame eenyu?",
+      "ar": "أي نبي كان له عين عمياء؟"
+    },
+    "options": {
+      "en": [
+        "Prophet Musa (A.S)",
+        "Prophet Nuh (A.S)",
+        "Prophet Zakariya (A.S)",
+        "Prophet Yaqub (A.S)"
+      ],
+      "am": [
+        "ነቢዩ ሙሳ (አ.ሰ)",
+        "ነቢዩ ኑህ (አ.ሰ)",
+        "ነቢዩ ዘካሪያ (አ.ሰ)",
+        "ነቢዩ ያዕቁብ (አ.ሰ)"
+      ],
+      "om": [
+        "Nabi Muusaa(A.S)",
+        "Nabi Nuuh(A.S)",
+        "Nabi Zakkaariyaa(A.S)",
+        "Nabi Yaaquub(A.S)"
+      ],
+      "ar": ["النبي موسى", "النبي نوح", "النبي زكريا", "النبي يعقوب"]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 42,
+    "category": "Prophets",
+    "question": {
+      "en": "Who is the father of Maryam?",
+      "am": "የማርያም አባት ማን ነው?",
+      "om": "Abbaan Maryam eenyu?",
+      "ar": "من هو والد مريم؟"
+    },
+    "options": {
+      "en": [
+        "Luqmaan",
+        "Nuh (عَلَيْهِ ٱلسَّلَامُ)",
+        "Imraan",
+        "Yaquub (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "am": [
+        "ሉቅማን",
+        "ኑህ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ኢምራን",
+        "ያዕቁብ (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "om": [
+        "Luqmaan",
+        "Nuuh (عَلَيْهِ ٱلسَّلَامُ)",
+        "Imraan",
+        "Yaaquub (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "ar": [
+        "لقمان",
+        "نوح (عَلَيْهِ ٱلسَّلَامُ)",
+        "عِمْرَان",
+        "يعقوب (عَلَيْهِ ٱلسَّلَامُ)"
+      ]
+    },
+    "answerIndex": 2
+  },
+  {
+    "id": 43,
+    "category": "Companions",
+    "question": {
+      "en": "During the Roman war, which woman killed seven enemy soldiers?",
+      "am": "በሮማውያን ጦርነት ወቅት የጠላትን ወታደሮች ሰባት የገደለችው ሴት ማን ነች?",
+      "om": "Yeroo waraana Ruum dubartiin loltoota aduwwii torba ajjeeste eenyu?",
+      "ar": "أثناء حرب الروم، أي امرأة قتلت سبعة جنود من العدو؟"
+    },
+    "options": {
+      "en": [
+        "Ummu Haran (رَضِيَ ٱللَّهُ عَنْهَا)",
+        "Ummu Ammarah (رَضِيَ ٱللَّهُ عَنْهَا)",
+        "Ummu Jamil (رَضِيَ ٱللَّهُ عَنْهَا)",
+        "Rumaysah (رَضِيَ ٱللَّهُ عَنْهَا)"
+      ],
+      "am": [
+        "ኡሙ ሐራን (رَضِيَ ٱللَّهُ عَنْهَا)",
+        "ኡሙ አማራህ (رَضِيَ ٱللَّهُ عَنْهَا)",
+        "ኡሙ ጃሚል (رَضِيَ ٱللَّهُ عَنْهَا)",
+        "ሩማይሳ (رَضِيَ ٱللَّهُ عَنْهَا)"
+      ],
+      "om": [
+        "Ummu Haraan (رَضِيَ ٱللَّهُ عَنْهَا)",
+        "Ummu Ammaaraa (رَضِيَ ٱللَّهُ عَنْهَا)",
+        "Ummu Jamiil (رَضِيَ ٱللَّهُ عَنْهَا)",
+        "Rumaaysaa (رَضِيَ ٱللَّهُ عَنْهَا)"
+      ],
+      "ar": [
+        "أم حران (رَضِيَ ٱللَّهُ عَنْهَا)",
+        "أم عمارة (رَضِيَ ٱللَّهُ عَنْهَا)",
+        "أم جميل (رَضِيَ ٱللَّهُ عَنْهَا)",
+        "رميصة (رَضِيَ ٱللَّهُ عَنْهَا)"
+      ]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 44,
+    "category": "Revealed Books",
+    "question": {
+      "en": "On whom was the Zabur revealed?",
+      "am": "ዘቡር በማን ላይ ተወረደ?",
+      "om": "Kitaabni Zabuur eenyurratti bu'e?",
+      "ar": "على من أُنزل الزبور؟"
+    },
+    "options": {
+      "en": [
+        "Prophet Musa (عَلَيْهِ ٱلسَّلَامُ)",
+        "Prophet Dawud (عَلَيْهِ ٱلسَّلَامُ)",
+        "Prophet Zakariya (عَلَيْهِ ٱلسَّلَامُ)",
+        "Prophet Lut (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "am": [
+        "ነቢዩ ሙሳ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ዳውድ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ዘካርያህ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ሉጥ (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "om": [
+        "Nabi Muusaa (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Daawud (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Zakkaariyaa (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Luux (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "ar": [
+        "النبي موسى (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي داوود (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي زكريا (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي لوط (عَلَيْهِ ٱلسَّلَامُ)"
+      ]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 45,
+    "category": "Revealed Books",
+    "question": {
+      "en": "What is the name of the book revealed to Prophet Musa (AS)?",
+      "am": "በነቢዩ ሙሳ (عَلَيْهِ ٱلسَّلَامُ) ላይ የተወረደው መጽሐፍ ስም ምንድነው?",
+      "om": "Kitaabni nabi Muusaa irrati bu'e maal jedhama?",
+      "ar": "ما اسم الكتاب الذي أُنزل على النبي موسى (عَلَيْهِ ٱلسَّلَامُ)؟"
+    },
+    "options": {
+      "en": ["Zabur", "Tawrat", "Injil", "Furqan"],
+      "am": ["ዛቡር", "ታውራት", "ኢንጂል", "ፉርቃን"],
+      "om": ["Zabuur", "Tawraat", "Injiil", "Furqaan"],
+      "ar": ["الزبور", "التوراة", "الإنجيل", "الفرقان"]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 46,
+    "category": "Prophets",
+    "question": {
+      "en": "Which prophet was sawn in half?",
+      "am": "ወገባቸው የተቆረጠ ነብይ ማነው?",
+      "om": "Nabiyyiin Mudhii isaa cite eenyu?",
+      "ar": "أي نبي نُشر نصفين؟"
+    },
+    "options": {
+      "en": [
+        "Prophet Musa (AS)",
+        "Prophet Nuh (AS)",
+        "Prophet Zakariya (AS)",
+        "Prophet Idris (AS)"
+      ],
+      "am": [
+        "ነቢዩ ሙሳ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ኑህ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ዘካርያስ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ኢድሪስ (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "om": [
+        "Nabi Muusaa (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Nuuh (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Zakkaariyaa (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Indris (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "ar": [
+        "النبي موسى (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي نوح (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي زكريا (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي إدريس (عَلَيْهِ ٱلسَّلَامُ)"
+      ]
+    },
+    "answerIndex": 2
+  },
+  {
+    "id": 47,
+    "category": "Prophets",
+    "question": {
+      "en": "Which prophet cried after being separated from Prophet Muhammad ﷺ during the Mi'raj?",
+      "am": "በሚራጅ ጊዜ ረሱል ﷺ ተለይቶ ያለበት በኋላ ያለቀሰው ነቢይ ማነው?",
+      "om": "Nabiiyyiin gaafa Rasuulli keenya ﷺ Samii ol bahe yeroo rasuulaan gargar bahee booda kan boohe eenyu?",
+      "ar": "أي نبي بكى بعد أن افترق عن النبي محمد ﷺ في المعراج؟"
+    },
+    "options": {
+      "en": [
+        "Prophet Musa (AS)",
+        "Prophet Nuh (AS)",
+        "Prophet Ibrahim (AS)",
+        "Prophet Idris (AS)"
+      ],
+      "am": [
+        "ነቢዩ ሙሳ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ኑህ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ኢብራሂም (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ኢድሪስ (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "om": [
+        "Nabi Muusaa (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Nuuh (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Ibraahim (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Indris (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "ar": [
+        "النبي موسى (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي نوح (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي إبراهيم (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي إدريس (عَلَيْهِ ٱلسَّلَامُ)"
+      ]
+    },
+    "answerIndex": 2
+  },
+  {
+    "id": 48,
+    "category": "Prophets",
+    "question": {
+      "en": "Which prophet is in the first heaven?",
+      "am": "በመጀመሪያው ሰማይ ውስጥ ያለው ነቢይ ማነው?",
+      "om": "Nabiyyiin Samii tokkoffaa keessa jiru eenyu?",
+      "ar": "أي نبي في السماء الأولى؟"
+    },
+    "options": {
+      "en": [
+        "Prophet Musa (AS)",
+        "Prophet Nuh (AS)",
+        "Prophet Adam (AS)",
+        "Prophet Idris (AS)"
+      ],
+      "am": [
+        "ነቢዩ ሙሳ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ኑህ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ አዳም (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ኢድሪስ (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "om": [
+        "Nabi Muusaa (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Nuuh (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Aadam (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Indris (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "ar": [
+        "النبي موسى (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي نوح (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي آدم (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي إدريس (عَلَيْهِ ٱلسَّلَامُ)"
+      ]
+    },
+    "answerIndex": 2
+  },
+  {
+    "id": 49,
+    "category": "Prophets",
+    "question": {
+      "en": "What is the name of the father of Prophet Ibrahim (عَلَيْهِ ٱلسَّلَامُ)?",
+      "am": "የነቢዩ ኢብራሂም (عَلَيْهِ ٱلسَّلَامُ) አባት ስም ማነው?",
+      "om": "Abbaan Nabi Ibraahim (عَلَيْهِ ٱلسَّلَامُ) eenyu?",
+      "ar": "ما اسم والد النبي إبراهيم (عَلَيْهِ ٱلسَّلَامُ)؟"
+    },
+    "options": {
+      "en": ["Azar", "Imran", "Yaqub (AS)", "Nuh (AS)"],
+      "am": [
+        "አዛር",
+        "ኢምራን",
+        "ያዕቁብ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ኑህ (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "om": [
+        "Azaar",
+        "Imraan",
+        "Yaaquub (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nuuh (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "ar": [
+        "آزر",
+        "عِمْرَان",
+        "يعقوب (عَلَيْهِ ٱلسَّلَامُ)",
+        "نوح (عَلَيْهِ ٱلسَّلَامُ)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 50,
+    "category": "Prophets",
+    "question": {
+      "en": "Which prophet was swallowed by a big fish?",
+      "am": "በታላቅ ዓሣ የተዋጠ ነቢይ ማነው?",
+      "om": "Nabiin qurxummii guddaan liqimfame eenyu?",
+      "ar": "أي نبي ابتلعه الحوت الكبير؟"
+    },
+    "options": {
+      "en": [
+        "Prophet Yunus (AS)",
+        "Prophet Musa (AS)",
+        "Prophet Yusuf (AS)",
+        "Prophet Idris (AS)"
+      ],
+      "am": [
+        "ነቢዩ ዩነስ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ሙሳ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ዮሴፍ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ኢድሪስ (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "om": [
+        "Nabi Yunus (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Muusaa (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Yusuf (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Indris (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "ar": [
+        "النبي يونس (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي موسى (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي يوسف (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي إدريس (عَلَيْهِ ٱلسَّلَامُ)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 51,
+    "category": "Prophets",
+    "question": {
+      "en": "Which prophet is in the third heaven?",
+      "am": "በሦስተኛው ሰማይ ላይ ያለው ነቢይ ማነው?",
+      "om": "Nabiyyiin samii sadaffaa keessatti argamu eenyu?",
+      "ar": "من هو النبي الذي في السماء الثالثة؟"
+    },
+    "options": {
+      "en": [
+        "Prophet Musa (عَلَيْهِ ٱلسَّلَامُ)",
+        "Prophet Yusuf (عَلَيْهِ ٱلسَّلَامُ)",
+        "Prophet Zakariya (عَلَيْهِ ٱلسَّلَامُ)",
+        "Prophet Idris (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "am": [
+        "ነቢዩ ሙሳ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ዮሴፍ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ዘካርያስ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ኢድሪስ (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "om": [
+        "Nabi Muusaa (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Yuusuuf (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Zakkaariyaa (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Indris (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "ar": [
+        "النبي موسى (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي يوسف (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي زكريا (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي إدريس (عَلَيْهِ ٱلسَّلَامُ)"
+      ]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 52,
+    "category": "Prophets",
+    "question": {
+      "en": "Which prophet is in the fourth heaven?",
+      "am": "በአራተኛው ሰማይ ላይ ያለው ነቢይ ማነው?",
+      "om": "Nabiyyiin samii arfaffaa keessatti argamu eenyu?",
+      "ar": "من هو النبي الذي في السماء الرابعة؟"
+    },
+    "options": {
+      "en": [
+        "Prophet Musa (عَلَيْهِ ٱلسَّلَامُ)",
+        "Prophet Nuh (عَلَيْهِ ٱلسَّلَامُ)",
+        "Prophet Zakariya (عَلَيْهِ ٱلسَّلَامُ)",
+        "Prophet Idris (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "am": [
+        "ነቢዩ ሙሳ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ኑህ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ዘካርያስ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ኢድሪስ (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "om": [
+        "Nabi Muusaa (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Nuuh (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Zakkaariyaa (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Indris (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "ar": [
+        "النبي موسى (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي نوح (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي زكريا (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي إدريس (عَلَيْهِ ٱلسَّلَامُ)"
+      ]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 53,
+    "category": "Prophets",
+    "question": {
+      "en": "Which prophet is in the fifth heaven?",
+      "am": "በአምስተኛው ሰማይ ላይ ያለው ነቢይ ማነው?",
+      "om": "Nabiyyiin samii shanaffaa keessatti argamu eenyu?",
+      "ar": "من هو النبي الذي في السماء الخامسة؟"
+    },
+    "options": {
+      "en": [
+        "Prophet Musa (عَلَيْهِ ٱلسَّلَامُ)",
+        "Prophet Nuh (عَلَيْهِ ٱلسَّلَامُ)",
+        "Prophet Zakariya (عَلَيْهِ ٱلسَّلَامُ)",
+        "Prophet Harun (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "am": [
+        "ነቢዩ ሙሳ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ኑህ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ዘካርያስ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ሐሩን (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "om": [
+        "Nabi Muusaa (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Nuuh (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Zakkaariyaa (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Haaruun (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "ar": [
+        "النبي موسى (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي نوح (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي زكريا (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي هارون (عَلَيْهِ ٱلسَّلَامُ)"
+      ]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 54,
+    "category": "Prophets",
+    "question": {
+      "en": "Which prophet is in the sixth heaven?",
+      "am": "በስድስተኛው ሰማይ ላይ ያለው ነቢይ ማነው?",
+      "om": "Nabiyyiin samii jahaffaa keessatti argamu eenyu?",
+      "ar": "من هو النبي الذي في السماء السادسة؟"
+    },
+    "options": {
+      "en": [
+        "Prophet Musa (عَلَيْهِ ٱلسَّلَامُ)",
+        "Prophet Nuh (عَلَيْهِ ٱلسَّلَامُ)",
+        "Prophet Zakariya (عَلَيْهِ ٱلسَّلَامُ)",
+        "Prophet Idris (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "am": [
+        "ነቢዩ ሙሳ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ኑህ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ዘካርያስ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ኢድሪስ (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "om": [
+        "Nabi Muusaa (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Nuuh (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Zakkaariyaa (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Indris (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "ar": [
+        "النبي موسى (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي نوح (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي زكريا (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي إدريس (عَلَيْهِ ٱلسَّلَامُ)"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 55,
+    "category": "Prophets",
+    "question": {
+      "en": "Which prophet is in the seventh heaven?",
+      "am": "በሰባተኛው ሰማይ ላይ ያለው ነቢይ ማነው?",
+      "om": "Nabiyyiin samii torbaffaa keessatti argamu eenyu?",
+      "ar": "من هو النبي الذي في السماء السابعة؟"
+    },
+    "options": {
+      "en": [
+        "Prophet Musa (عَلَيْهِ ٱلسَّلَامُ)",
+        "Prophet Nuh (عَلَيْهِ ٱلسَّلَامُ)",
+        "Prophet Ibrahim (عَلَيْهِ ٱلسَّلَامُ)",
+        "Prophet Isa (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "am": [
+        "ነቢዩ ሙሳ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ኑህ (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ኢብራሂም (عَلَيْهِ ٱلسَّلَامُ)",
+        "ነቢዩ ኢየሱስ (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "om": [
+        "Nabi Muusaa (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Nuuh (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Ibraahim (عَلَيْهِ ٱلسَّلَامُ)",
+        "Nabi Iisaa (عَلَيْهِ ٱلسَّلَامُ)"
+      ],
+      "ar": [
+        "النبي موسى (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي نوح (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي إبراهيم (عَلَيْهِ ٱلسَّلَامُ)",
+        "النبي عيسى (عَلَيْهِ ٱلسَّلَامُ)"
+      ]
+    },
+    "answerIndex": 2
+  },
+  {
+    "id": 56,
+    "category": "Islamic Knowledge",
+    "question": {
+      "en": "Which river does Allah سُبْحَانَهُ وَتَعَالَى send a punished person after judging them, without entering Paradise?",
+      "am": "ጀነት ሳይገባ አላህ ከፈረደባቸው በኋላ የተቀጣ ሰው የሚልከው የትኛውን ወንዝ ነው?",
+      "om": "Rabbi سُبْحَانَهُ وَتَعَالَى Nama Azaaba seenee Erga qixaatee booda osoo Jannata hin seensisin laga kamitti isa darba?",
+      "ar": "أي نهر يمر به الشخص المعذب بعد أن يُقضى عليه من قبل الله سُبْحَانَهُ وَتَعَالَى دون أن يدخل الجنة؟"
+    },
+    "options": {
+      "en": ["River Kawsar", "River Zamzam", "River Hawdii", "River Hayaah"],
+      "am": ["ወንዝ ካውሰር", "ወንዝ ዛምዛም", "ወንዝ ሃውዲ", "ወንዝ ሀያህ"],
+      "om": ["Laga Kawsar", "Laga Zamzam", "Laga Hawdii", "Laga Hayaah"],
+      "ar": ["نهر الكوثر", "نهر زمزم", "نهر الحوض", "نهر الحياة"]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 57,
+    "category": "Islamic Knowledge",
+    "question": {
+      "en": "How long is one day of the Day of Judgment in terms of our days?",
+      "am": "ከዘመናችን አንፃር የፍርዱ ቀን አንድ ቀን ስንት ነው?",
+      "om": "Guyyaan qiyaamaa tokko gara guyyaa keenyaatti yoo deebisnu hagam ta'a?",
+      "ar": "كم يومًا يعادل يوم القيامة بالنسبة لأيامنا؟"
+    },
+    "options": {
+      "en": ["1000 years", "100 years", "1500 years", "1 year"],
+      "am": ["1000 ዓመት", "100 ዓመት", "1500 ዓመት", "1 ዓመት"],
+      "om": [
+        "Waggaa Kuma tokko",
+        "Waggaa Kuma dhibba",
+        "Waggaa kuma Shantama",
+        "Waggaa Tokko"
+      ],
+      "ar": ["ألف سنة", "مائة سنة", "ألف وخمسمائة سنة", "سنة واحدة"]
+    },
+    "answerIndex": 2
+  },
+  {
+    "id": 58,
+    "category": "Islamic Knowledge",
+    "question": {
+      "en": "What is the age of the people of Paradise when they enter Paradise?",
+      "am": "የጀነት ሰዎች ጀነት ሲገቡ እድሜያቸው ስንት ነው?",
+      "om": "Warri jannataa yeroo jannata seenan umriin isaanii meeqa?",
+      "ar": "كم عمر أهل الجنة عند دخولهم الجنة؟"
+    },
+    "options": {
+      "en": ["33", "25", "35", "40"],
+      "am": ["33", "25", "35", "40"],
+      "om": ["33", "25", "35", "40"],
+      "ar": ["33", "25", "35", "40"]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 59,
+    "category": "Islamic Knowledge",
+    "question": {
+      "en": "From what were angels created?",
+      "am": "መላእክት ከምን ተፈጠሩ?",
+      "om": "Mala'ikoonni maal irraa uumaman?",
+      "ar": "مِن ماذا خُلِقَت الملائكة؟"
+    },
+    "options": {
+      "en": ["Water", "Air", "Light", "Soil"],
+      "am": ["ውሃ", "ነፋስ", "ብርሃን", "መሬት"],
+      "om": ["Bishaan", "Qillensa", "Ifa", "Biyyee"],
+      "ar": ["الماء", "الهواء", "النور", "التراب"]
+    },
+    "answerIndex": 2
+  },
+  {
+    "id": 60,
+    "category": "Islamic Knowledge",
+    "question": {
+      "en": "From what was Shaytan (Satan) created?",
+      "am": "ሰይጣን (ሰይጣን) ከምን ተፈጠረ?",
+      "om": "Shayxaanni maal irraa uumame?",
+      "ar": "مِن ماذا خُلِقَ الشيطان؟"
+    },
+    "options": {
+      "en": ["Water", "Fire", "Light", "Soil"],
+      "am": ["ውሃ", "እሳት", "ብርሃን", "መሬት"],
+      "om": ["Bishaan", "Ibidda", "Ifa", "Biyyee"],
+      "ar": ["الماء", "النار", "النور", "التراب"]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 61,
+    "category": "Islamic Knowledge",
+    "question": {
+      "en": "What was the name of Madinah before Islam?",
+      "am": "ከእስልምና በፊት የመዲና ስም ማን ነበር?",
+      "om": "Maqaan Madiinaa yeroo Islaamummaan duraa maal jedhamti?",
+      "ar": "ما كان اسم المدينة قبل الإسلام؟"
+    },
+    "options": {
+      "en": ["Xaybaa", "Yasrib", "Xaa'if", "Muhajir"],
+      "am": ["ሸይባ", "ያስሪብ", "ሻኢፍ", "ሙሀጅር"],
+      "om": ["Xaybaa", "Yasriib", "Xaa'if", "Muhaajir"],
+      "ar": ["خيبر", "يثرِب", "خائف", "مهاجر"]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 62,
+    "category": "Islamic Knowledge",
+    "question": {
+      "en": "For how long will the Dajjal stay on earth?",
+      "am": "ዳጃል በምድር ላይ ምን ያህል ይቆያል?",
+      "om": "Dajjaal Lafa kanarra dhufee hagam lafarra tura?",
+      "ar": "كم من الوقت سيبقى الدجال على الأرض؟"
+    },
+    "options": {
+      "en": ["40 years", "40 days", "2 weeks", "2 years"],
+      "am": ["40 ዓመት", "40 ቀናት", "2 ሳምንት", "2 ዓመት"],
+      "om": ["Waggaa 40", "Guyyaa 40", "Torban 2", "Waggaa 2"],
+      "ar": ["40 سنة", "40 يومًا", "أسبوعان", "سنتان"]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 63,
+    "category": "Islamic Knowledge",
+    "question": {
+      "en": "Which battles did the Prophet ﷺ fight during the month of Ramadan?",
+      "am": "ነቢዩ ﷺ በረመዷን ወር የተዋጉት የትኛው ጦርነት ነው?",
+      "om": "Duulli (Jihaadni) Rasuulli ﷺ ji'a Ramadaanaa keessa duulan duula kami?",
+      "ar": "أي المعارك حاربها الرسول ﷺ في شهر رمضان؟"
+    },
+    "options": {
+      "en": [
+        "Battle of Uhud",
+        "Battle of Badr",
+        "Conquest of Makkah",
+        "Battle of Badr and Conquest of Makkah"
+      ],
+      "am": ["የኡሁድ ጦርነት", "የበድር ጦርነት", "የምካካ ግዢ", "የበድር እና የምካካ ጦርነት"],
+      "om": [
+        "Lola Uhud",
+        "Lola Badrii",
+        "Fathii Makkaa",
+        "Lola Badrii fi Fathii Makkaa"
+      ],
+      "ar": ["غزوة أُحد", "غزوة بدر", "فتح مكة", "غزوة بدر وفتح مكة"]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 64,
+    "category": "Islamic Knowledge",
+    "question": {
+      "en": "On which day of Ramadan did the Battle of Badr occur?",
+      "am": "የበድር ጦርነት የተካሄደው በየትኛው የረመዳን ቀን ነበር?",
+      "om": "Duulli (Lolli) Badrii Gaafa Ramadaana meeqaatti ta'e?",
+      "ar": "في أي يوم من رمضان وقعت غزوة بدر؟"
+    },
+    "options": {
+      "en": ["14th Ramadan", "15th Ramadan", "16th Ramadan", "17th Ramadan"],
+      "am": ["14 ረመዳና", "15 ረመዳና", "16 ረመዳና", "17 ረመዳና"],
+      "om": [
+        "Ramadaana kudha arfaffaa",
+        "Ramadaana kudha shanaffaa",
+        "Ramadaana kudha jahaffaa",
+        "Ramadaana kudha torbaffaa"
+      ],
+      "ar": ["14 رمضان", "15 رمضان", "16 رمضان", "17 رمضان"]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 65,
+    "category": "Islamic Knowledge",
+    "question": {
+      "en": "In which year of Hijrah did the Battle of Uhud take place?",
+      "am": "የኡሁድ ጦርነት በምን ዓመት የሂጃራ ነበር?",
+      "om": "Duulli (Lolli) Uhud bara Hijraa meeqaatti ta'e?",
+      "ar": "في أي سنة هجرية وقعت غزوة أحد؟"
+    },
+    "options": {
+      "en": ["4th Hijrah", "3rd Hijrah", "5th Hijrah", "10th Hijrah"],
+      "am": ["4 ዓመት ሂጃራ", "3 ዓመት ሂጃራ", "5 ዓመት ሂጃራ", "10 ዓመት ሂጃራ"],
+      "om": ["Hijraa 4ffaa", "Hijraa 3ffaa", "Hijraa 5ffaa", "Hijraa 10ffaa"],
+      "ar": [
+        "الهجرة الرابعة",
+        "الهجرة الثالثة",
+        "الهجرة الخامسة",
+        "الهجرة العاشرة"
+      ]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 66,
+    "category": "Islamic Knowledge",
+    "question": {
+      "en": "Who was buried with Hamza during the Battle of Uhud?",
+      "am": "በኡሑድ ጦርነት ከሃምዛ ጋር የተቀበረው ማን ነው?",
+      "om": "Gaafa Lola Uhud Eenyutu Hamzaa Waliin Eenyutu Awwaalame?",
+      "ar": "من دُفن مع حمزة في غزوة أحد؟"
+    },
+    "options": {
+      "en": [
+        "Abdallah Ibn Mas'ud رَضِيَ ٱللَّهُ عَنْهُ",
+        "Abdallah Ibn Jahsh رَضِيَ ٱللَّهُ عَنْهُ",
+        "Abdallah Ibn Salama رَضِيَ ٱللَّهُ عَنْهُ",
+        "Abdallah Ibn Ureiyqix رَضِيَ ٱللَّهُ عَنْهُ"
+      ],
+      "am": [
+        "አብዱላህ ኢብኑ ማስኡድ رَضِيَ ٱللَّهُ عَنْهُ",
+        "አብዱላህ ኢብኑ ጃሽ رَضِيَ ٱللَّهُ عَنْهُ",
+        "አብዱላህ ኢብኑ ሰላማ رَضِيَ ٱللَّهُ عَنْهُ",
+        "አብዱላህ ኢብኑ ኡሬይቂስ رَضِيَ ٱللَّهُ عَنْهُ"
+      ],
+      "om": [
+        "Abdallah Ibnu Mas'ud رَضِيَ ٱللَّهُ عَنْهُ",
+        "Abdallah Ibnu Jahsh رَضِيَ ٱللَّهُ عَنْهُ",
+        "Abdallah Ibnu Salaamaa رَضِيَ ٱللَّهُ عَنْهُ",
+        "Abdallah Ibnu Ureeyqix رَضِيَ ٱللَّهُ عَنْهُ"
+      ],
+      "ar": [
+        "عبد الله بن مسعود رَضِيَ ٱللَّهُ عَنْهُ",
+        "عبد الله بن جحش رَضِيَ ٱللَّهُ عَنْهُ",
+        "عبد الله بن سلامة رَضِيَ ٱللَّهُ عَنْهُ",
+        "عبد الله بن عريقش رَضِيَ ٱللَّهُ عَنْهُ"
+      ]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 67,
+    "category": "Islamic Knowledge",
+    "question": {
+      "en": "How many battles did the Prophet ﷺ fight in the 2nd year of Hijrah?",
+      "am": "ነብዩ (ሶ.ዐ.ወ) በ 2ኛው የሂጅራ አመት ስንት ጦርነት ተዋግተዋል?",
+      "om": "Bara Hijraa 2ffaa keessa Rasuulli ﷺ Duula meeqa duulani?",
+      "ar": "كم عدد الغزوات التي خاضها الرسول ﷺ في السنة الثانية من الهجرة؟"
+    },
+    "options": {
+      "en": ["10", "15", "20", "8"],
+      "am": ["10", "15", "20", "8"],
+      "om": ["Duula 10", "Duula 15", "Duula 20", "Duula 8"],
+      "ar": ["10", "15", "20", "8"]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 68,
+    "category": "Islamic Knowledge",
+    "question": {
+      "en": "Which battle did the Prophet ﷺ fight in the 2nd year of Hijrah?",
+      "am": "በሂጃራ 2ኛው ዓመት ነቢዩ ﷺ የተወጣው ጦርነት ምንድነው?",
+      "om": "Bara Hijraa 2ffaa keessa Duula Rasuulli ﷺ duule kami?",
+      "ar": "أي المعركة خاضها الرسول ﷺ في السنة الثانية من الهجرة؟"
+    },
+    "options": {
+      "en": [
+        "Battle of Uhud",
+        "Battle of Badr",
+        "Battle of Hamra Al-Asad",
+        "Battle of Dhat Ar-Riqaa"
+      ],
+      "am": ["የኡሁድ ጦርነት", "የበድር ጦርነት", "የሀምራ አል-አሳድ", "የዛቱ አር-ሪቃ"],
+      "om": [
+        "Duula Uhud",
+        "Duula Badrii",
+        "Duula Hamraa Al-Asad",
+        "Duula Zaatu Ar-riqaa'ii"
+      ],
+      "ar": ["غزوة أحد", "غزوة بدر", "غزوة حمراء الأسد", "غزوة ذات الرقاع"]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 69,
+    "category": "Islamic Knowledge",
+    "question": {
+      "en": "Which battle did the Prophet ﷺ fight in the 8th year of Hijrah?",
+      "am": "ነብዩ (ሶ.ዐ.ወ) በሂጅራ 8ኛ አመት የተዋጉት የትኛውን ጦርነት ነው?",
+      "om": "Bara Hijraa 8ffaa keessa Duula Rasuulli ﷺ duule kami?",
+      "ar": "أي المعركة خاضها الرسول ﷺ في السنة الثامنة من الهجرة؟"
+    },
+    "options": {
+      "en": [
+        "Battle of Mu'tah",
+        "Conquest of Makkah",
+        "Battle of Khaybar",
+        "All of the above"
+      ],
+      "am": ["የሙዓታ ጦርነት", "የማከናወን እና እንቅስቃሴ", "የክየብር ጦርነት", "ሁሉም"],
+      "om": [
+        "Duula Mu'utaa",
+        "Duula Fathii Makkaa",
+        "Duula Xaa'if",
+        "Hundumaa"
+      ],
+      "ar": ["غزوة مؤتة", "فتح مكة", "غزوة خيبر", "جميع ما ذكر"]
+    },
+    "answerIndex": 3
+  },
+  {
+    "id": 70,
+    "category": "Islamic Knowledge",
+    "question": {
+      "en": "How many battles did the Prophet ﷺ fight in total?",
+      "am": "ነቢዩ ﷺ በጠቅላላ ስንት ጦርነቶችን ተዋግተዋል?",
+      "om": "Walumaa galatti Rasuulli ﷺ Duula meeqa duulan?",
+      "ar": "كم عدد الغزوات التي خاضها الرسول ﷺ في المجموع؟"
+    },
+    "options": {
+      "en": ["29", "30", "28", "25"],
+      "am": ["29", "30", "28", "25"],
+      "om": ["Duula 29", "Duula 30", "Duula 28", "25"],
+      "ar": ["29", "30", "28", "25"]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 71,
+    "category": "Islamic Knowledge",
+    "question": {
+      "en": "What is the name of the honored wife of the Prophet ﷺ, Zaynab bint Jahsh?",
+      "am": "የተከበረችው የነብዩ (ሶ.ዐ.ወ) ሚስት ዘይነብ ቢንት ጃህሽ ማን ትባላለች?",
+      "om": "Maqaan kabajaa haadha warraa Rasuulaa ﷺ Zeeynabaa Bint Jahshiy eenyu?",
+      "ar": "ما اسم زوجة الرسول ﷺ الكريمة زينب بنت جحش؟"
+    },
+    "options": {
+      "en": [
+        "Ummu Hakim رَضِيَ ٱللَّهُ عَنْهَا",
+        "Ummu Haraan رَضِيَ ٱللَّهُ عَنْهَا",
+        "Ummu Ammaaraa رَضِيَ ٱللَّهُ عَنْهَا",
+        "Ummu Jamiil رَضِيَ ٱللَّهُ عَنْهَا"
+      ],
+      "am": [
+        "ኡሙ ሀኪም رَضِيَ ٱللَّهُ عَنْهَا",
+        "ኡሙ ሀራን رَضِيَ ٱللَّهُ عَنْهَا",
+        "ኡሙ አማራ ረቺ رَضِيَ ٱللَّهُ عَنْهَا",
+        "ኡሙ ጃሚል رَضِيَ ٱللَّهُ عَنْهَا"
+      ],
+      "om": [
+        "Ummu Hakiim رَضِيَ ٱللَّهُ عَنْهَا",
+        "Ummu Haraan رَضِيَ ٱللَّهُ عَنْهَا",
+        "Ummu Ammaaraa رَضِيَ ٱللَّهُ عَنْهَا",
+        "Ummu Jamiil رَضِيَ ٱللَّهُ عَنْهَا"
+      ],
+      "ar": [
+        "أم حكيم رَضِيَ ٱللَّهُ عَنْهَا",
+        "أم هارون رَضِيَ ٱللَّهُ عَنْهَا",
+        "أم عمارة رَضِيَ ٱللَّهُ عَنْهَا",
+        "أم جميل رَضِيَ ٱللَّهُ عَنْهَا"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 72,
+    "category": "Islamic Knowledge",
+    "question": {
+      "en": "Who is the honored wife of the Prophet ﷺ, Khadijah bint Khuwaylid?",
+      "am": "የተከበረችው የነብዩ (ሶ.ዐ.ወ) ሚስት ኸዲጃ ቢንት ኩወይሊድ ማን ናት?",
+      "om": "Maqaan kabajaa haadha warraa Rasuulaa ﷺ Khadijjah Bint Khuwaylid eenyu?",
+      "ar": "من هي زوجة الرسول ﷺ الفاضلة خديجة بنت خويلد؟"
+    },
+    "options": {
+      "en": [
+        "Ummu Hind رَضِيَ ٱللَّهُ عَنْهَا",
+        "Ummu Salama رَضِيَ ٱللَّهُ عَنْهَا",
+        "Ummu Habibah رَضِيَ ٱللَّهُ عَنْهَا",
+        "Ummu Jamil رَضِيَ ٱللَّهُ عَنْهَا"
+      ],
+      "am": [
+        "ኡሙ ሂንዲ رَضِيَ ٱللَّهُ عَنْهَا",
+        "ኡሙ ሳላማ رَضِيَ ٱللَّهُ عَنْهَا",
+        "ኡሙ ሀቢባ رَضِيَ ٱللَّهُ عَنْهَا",
+        "ኡሙ ጃሚል رَضِيَ ٱللَّهُ عَنْهَا"
+      ],
+      "om": [
+        "Ummu Hind رَضِيَ ٱللَّهُ عَنْهَا",
+        "Ummu Salama رَضِيَ ٱللَّهُ عَنْهَا",
+        "Ummu Habibah رَضِيَ ٱللَّهُ عَنْهَا",
+        "Ummu Jamil رَضِيَ ٱللَّهُ عَنْهَا"
+      ],
+      "ar": [
+        "أم هندي رَضِيَ ٱللَّهُ عَنْهَا",
+        "أم سلمى رَضِيَ ٱللَّهُ عَنْهَا",
+        "أم حبيبة رَضِيَ ٱللَّهُ عَنْهَا",
+        "أم جميل رَضِيَ ٱللَّهُ عَنْهَا"
+      ]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 73,
+    "category": "Islamic Knowledge",
+    "question": {
+      "en": "Who is the honored wife of the Prophet ﷺ, Ramlah bint Abi Sufyan?",
+      "am": "የተከበረችው የነብዩ ﷺ ሚስት ራምላህ ቢንት አቢ ሱፍያን ማን ናት?",
+      "om": "Maqaan kabajaa haadha warraa Rasuulaa ﷺ Ramlah Bint Abi Sufiyan eenyu?",
+      "ar": "من هي زوجة الرسول ﷺ الفاضلة رملة بنت أبي سفيان؟"
+    },
+    "options": {
+      "en": [
+        "Ummu Hind رَضِيَ ٱللَّهُ عَنْهَا",
+        "Ummu Salama رَضِيَ ٱللَّهُ عَنْهَا",
+        "Ummu Habibah رَضِيَ ٱللَّهُ عَنْهَا",
+        "Ummu Jamil رَضِيَ ٱللَّهُ عَنْهَا"
+      ],
+      "am": [
+        "ኡሙ ሂንዲ رَضِيَ ٱللَّهُ عَنْهَا",
+        "ኡሙ ሳላማ رَضِيَ ٱللَّهُ عَنْهَا",
+        "ኡሙ ሀቢባ رَضِيَ ٱللَّهُ عَنْهَا",
+        "ኡሙ ጃሚል رَضِيَ ٱللَّهُ عَنْهَا"
+      ],
+      "om": [
+        "Ummu Hind رَضِيَ ٱللَّهُ عَنْهَا",
+        "Ummu Salama رَضِيَ ٱللَّهُ عَنْهَا",
+        "Ummu Habibah رَضِيَ ٱللَّهُ عَنْهَا",
+        "Ummu Jamil رَضِيَ ٱللَّهُ عَنْهَا"
+      ],
+      "ar": [
+        "أم هندي رَضِيَ ٱللَّهُ عَنْهَا",
+        "أم سلمى رَضِيَ ٱللَّهُ عَنْهَا",
+        "أم حبيبة رَضِيَ ٱللَّهُ عَنْهَا",
+        "أم جميل رَضِيَ ٱللَّهُ عَنْهَا"
+      ]
+    },
+    "answerIndex": 2
+  },
+  {
+    "id": 74,
+    "category": "Islamic Knowledge",
+    "question": {
+      "en": "Who was the first wife of the Prophet ﷺ?",
+      "am": "የነቢዩ ﷺ የመጀመሪያ ሚስት ማን ነበረች?",
+      "om": "Maqaan haadha warraa Rasuulaa ﷺ kan isaa jalqaba fuudhanii eenyu?",
+      "ar": "من كانت الزوجة الأولى للنبي ﷺ؟"
+    },
+    "options": {
+      "en": [
+        "Zaynab bint Jahsh رَضِيَ ٱللَّهُ عَنْهَا",
+        "Khadijah bint Khuwaylid رَضِيَ ٱللَّهُ عَنْهَا",
+        "Zaynab bint Khuzaymah رَضِيَ ٱللَّهُ عَنْهَا",
+        "Juwariyah bint al-Harith رَضِيَ ٱللَّهُ عَنْهَا"
+      ],
+      "am": [
+        "ዛይናብ ቢንት ጃሽ رَضِيَ ٱللَّهُ عَنْهَا",
+        "ክሃድጃ ቢንት ኩዌልድ رَضِيَ ٱللَّهُ عَنْهَا",
+        "ዛይናብ ቢንት ኩሁዜማ رَضِيَ ٱللَّهُ عَنْهَا",
+        "ጁዋሪያ ቢንት አል-ሀሪት رَضِيَ ٱللَّهُ عَنْهَا"
+      ],
+      "om": [
+        "Zaynab Bint Jahsh رَضِيَ ٱللَّهُ عَنْهَا",
+        "Khadijjah Bint Khuwaylid رَضِيَ ٱللَّهُ عَنْهَا",
+        "Zaynab Bint Khuzeeymaa رَضِيَ ٱللَّهُ عَنْهَا",
+        "Juwaariyaa Bint al-Hariz رَضِيَ ٱللَّهُ عَنْهَا"
+      ],
+      "ar": [
+        "زينب بنت جحش رَضِيَ ٱللَّهُ عَنْهَا",
+        "خديجة بنت خويلد رَضِيَ ٱللَّهُ عَنْهَا",
+        "زينب بنت خزيمة رَضِيَ ٱللَّهُ عَنْهَا",
+        "جويرية بنت الحارث رَضِيَ ٱللَّهُ عَنْهَا"
+      ]
+    },
+    "answerIndex": 1
+  },
+  {
+    "id": 75,
+    "category": "Islamic Knowledge",
+    "question": {
+      "en": "Who was the last wife of the Prophet ﷺ?",
+      "am": "የነቢዩ ﷺ የመጨረሻ ሚስት ማን ነበረች?",
+      "om": "Maqaan haadha warraa Rasuulaa ﷺ kan isaa dhumarratti fuudhanii eenyu?",
+      "ar": "من كانت الزوجة الأخيرة للنبي ﷺ؟"
+    },
+    "options": {
+      "en": [
+        "Zaynab bint Jahsh رَضِيَ ٱللَّهُ عَنْهَا",
+        "Hind bint Abi Umayyah رَضِيَ ٱللَّهُ عَنْهَا",
+        "Maymunah bint Harith رَضِيَ ٱللَّهُ عَنْهَا",
+        "Juwariyah bint al-Harith رَضِيَ ٱللَّهُ عَنْهَا"
+      ],
+      "am": [
+        "ዛይናብ ቢንት ጃሽ رَضِيَ ٱللَّهُ عَنْهَا",
+        "ሂንድ ቢንት አቢ ኡማያህ رَضِيَ ٱللَّهُ عَنْهَا",
+        "ማይሙና ቢንት ሀሪት رَضِيَ ٱللَّهُ عَنْهَا",
+        "ጁዋሪያ ቢንት አል-ሀሪት رَضِيَ ٱللَّهُ عَنْهَا"
+      ],
+      "om": [
+        "Zaynab Bint Jahsh رَضِيَ ٱللَّهُ عَنْهَا",
+        "Hind Bint Abi Umayyah رَضِيَ ٱللَّهُ عَنْهَا",
+        "Maymuunaa Bint Harizz رَضِيَ ٱللَّهُ عَنْهَا",
+        "Juwaariyaa Bint al-Hariz رَضِيَ ٱللَّهُ عَنْهَا"
+      ],
+      "ar": [
+        "زينب بنت جحش رَضِيَ ٱللَّهُ عَنْهَا",
+        "هند بنت أبي أمية رَضِيَ ٱللَّهُ عَنْهَا",
+        "ميمونة بنت حارث رَضِيَ ٱللَّهُ عَنْهَا",
+        "جويرية بنت الحارث رَضِيَ ٱللَّهُ عَنْهَا"
+      ]
+    },
+    "answerIndex": 2
+  },
+  {
+    "id": 76,
+    "category": "Islamic Knowledge",
+    "question": {
+      "en": "Which wife of the Prophet ﷺ is known for helping the poor and called 'Mother of the Poor'?",
+      "am": "ድሆችን በመርዳት የምትታወቀው እና ‘የድሆች እናት’ የምትባለው የነብዩ ﷺ ሚስት የትኛው ነው?",
+      "om": "Haadha warraa Rasuulaa ﷺ kan hiyyeessaa gargaaruutiin beekamtuu fi 'Haadha hiyyeessaa' jedhamuun beekamtuu eenyu?",
+      "ar": "من هي زوجة الرسول ﷺ المعروفة بمساعدة الفقراء وتُسمى 'أم الفقراء'؟"
+    },
+    "options": {
+      "en": [
+        "Zaynab bint Jahsh رَضِيَ ٱللَّهُ عَنْهَا",
+        "Hind bint Abi Umayyah رَضِيَ ٱللَّهُ عَنْهَا",
+        "Zaynab bint Khuzaymah رَضِيَ ٱللَّهُ عَنْهَا",
+        "Juwariyah bint al-Harith رَضِيَ ٱللَّهُ عَنْهَا"
+      ],
+      "am": [
+        "ዛይናብ ቢንት ጃሽ رَضِيَ ٱللَّهُ عَنْهَا",
+        "ሂንድ ቢንት አቢ ኡማያህ رَضِيَ ٱللَّهُ عَنْهَا",
+        "ዛይናብ ቢንት ኩሁዜማ رَضِيَ ٱللَّهُ عَنْهَا",
+        "ጁዋሪያ ቢንት አል-ሀሪት رَضِيَ ٱللَّهُ عَنْهَا"
+      ],
+      "om": [
+        "Zaynab Bint Jahsh رَضِيَ ٱللَّهُ عَنْهَا",
+        "Hind Bint Abi Umayyah رَضِيَ ٱللَّهُ عَنْهَا",
+        "Zaynab Bint Khuzeeymaa رَضِيَ ٱللَّهُ عَنْهَا",
+        "Juwaariyaa Bint al-Hariz رَضِيَ ٱللَّهُ عَنْهَا"
+      ],
+      "ar": [
+        "زينب بنت جحش رَضِيَ ٱللَّهُ عَنْهَا",
+        "هند بنت أبي أمية رَضِيَ ٱللَّهُ عَنْهَا",
+        "زينب بنت خزيمة رَضِيَ ٱللَّهُ عَنْهَا",
+        "جويرية بنت الحارث رَضِيَ ٱللَّهُ عَنْهَا"
+      ]
+    },
+    "answerIndex": 2
+  },
+  {
+    "id": 77,
+    "category": "Islamic Knowledge",
+    "question": {
+      "en": "How long did Fatimah (daughter of the Prophet ﷺ) live after her father ﷺ passed away?",
+      "am": "ፋቲማ (የነቢዩ ﷺ ልጅ) ከአባቷ ﷺ ከሞተበት በኋላ ምን ያህል ቆየች?",
+      "om": "Faaxumaan (Intala Rasuulaa ﷺ) erga abbaan ishee ﷺ Aakhiraa deemanii booda hagam turte gama Aakhiraa deemte?",
+      "ar": "كم عاشت فاطمة (ابنة الرسول ﷺ) بعد وفاة والدها ﷺ؟"
+    },
+    "options": {
+      "en": ["10 months", "10 years", "6 months", "6 years"],
+      "am": ["ወር 10", "ዓመት 10", "ወር 6", "ዓመት 6"],
+      "om": ["Ji'a 10", "Waggaa 10", "Ji'a 6", "Waggaa 6"],
+      "ar": ["10 أشهر", "10 سنوات", "6 أشهر", "6 سنوات"]
+    },
+    "answerIndex": 0
+  },
+  {
+    "id": 78,
+    "category": "Islamic Knowledge",
+    "question": {
+      "en": "Who sits between Paradise and Hell on the Day of Judgment?",
+      "am": "በቂያማ ቀን በጀነት እና በገሀነም መካከል የተቀመጠው ኢነማናቸው?",
+      "om": "Warri Guyyaa qiyaamaa Jannataa fi Jahannam gidduu taa'u eenyu?",
+      "ar": "من يجلس بين الجنة والنار يوم القيامة؟"
+    },
+    "options": {
+      "en": [
+        "People of Ahzaab",
+        "People of A'iraaf",
+        "People of Khaf",
+        "People of Ukhduud"
+      ],
+      "am": ["የአህዛብ ሕዝብ", "የአዕራፍ ሕዝብ", "የክሀፍ ሕዝብ", "የኡክዱድ ሕዝብ"],
+      "om": ["Warra Ahzaab", "Warra A'iraaf", "Warra Khaf", "Warra Ukhduud"],
+      "ar": ["أهل الأعراف", "أهل الأعراف", "أهل الخاف", "أهل الأخدود"]
     },
     "answerIndex": 1
   }

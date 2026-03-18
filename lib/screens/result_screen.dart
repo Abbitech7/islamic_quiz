@@ -5,6 +5,7 @@ import 'package:islamic_quiz/provider/quiz_provider.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:islamic_quiz/screens/bookmark_screen.dart';
 import 'package:islamic_quiz/screens/quiz_screen.dart';
+import 'package:islamic_quiz/screens/start.dart';
 import 'package:islamic_quiz/widgets/gasture_button.dart';
 
 class ResultScreen extends ConsumerStatefulWidget {
@@ -53,12 +54,12 @@ class _ResultScreenState extends ConsumerState<ResultScreen>
         shadowColor: const Color(0xFF000000),
         backgroundColor: primaryColor,
         iconTheme: const IconThemeData(color: Colors.white),
-        title: Text('result'.tr(), style: theme.textTheme.headlineLarge),
+        title: Text('result'.tr(), style: theme.textTheme.headlineSmall),
       ),
       body: SafeArea(
         child: Center(
           child: Padding(
-            padding: EdgeInsets.symmetric(horizontal: 40),
+            padding: EdgeInsets.symmetric(horizontal: 16),
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
@@ -138,16 +139,27 @@ class _ResultScreenState extends ConsumerState<ResultScreen>
                       ref.read(quizProvider.notifier).reset(ref);
                       Navigator.pushReplacement(
                         context,
-                        MaterialPageRoute(builder: (ctx) => const QuizScreen()),
+                        MaterialPageRoute(
+                          builder: (ctx) => const QuizScreen(
+                            isResume: false,
+                            isRestored: true,
+                          ),
+                        ),
                       );
                     }
                   },
                 ),
+
                 SizedBox(height: 10),
                 GastureButton(
-                  icon: Icons.save,
-                  text: "savescore".tr().toUpperCase(),
-                  onTab: () {},
+                  icon: Icons.arrow_back,
+                  text: "backtohome".tr().toUpperCase(),
+                  onTab: () {
+                    Navigator.pushReplacement(
+                      context,
+                      MaterialPageRoute(builder: (ctx) => StartScreen()),
+                    );
+                  },
                 ),
               ],
             ),

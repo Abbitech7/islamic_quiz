@@ -36,7 +36,7 @@ class TimerController extends StateNotifier<TimerState> {
     _timer = Timer.periodic(const Duration(seconds: 1), (timer) {
       if (state.secondsLeft <= 1) {
         timer.cancel();
-        state = state.copyWith(secondsLeft: 0, isRunning: false);
+        state = TimerState(isRunning: false, secondsLeft: 0);
       } else {
         state = state.copyWith(secondsLeft: state.secondsLeft - 1);
       }
